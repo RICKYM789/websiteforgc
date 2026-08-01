@@ -207,7 +207,7 @@ export const SERVICES: ServiceItem[] = [
     category: "academy",
     tagline: "Comprehensive foundation to launch your career as a certified beautician",
     description: "Learn skin analysis, facial therapies, waxing techniques, hair styling, threading, and client management through 100% practical hands-on training.",
-    benefits: ["Government-recognized certification", "Hands-on live client practice", "Job placement & salon startup guidance"],
+    benefits: ["Hands-on live client practice", "Job placement & salon startup guidance"],
     idealFor: "Beginners, career seekers, and aspiring beauty entrepreneurs",
     duration: "3 Months (Flexible batches)",
     popular: true,

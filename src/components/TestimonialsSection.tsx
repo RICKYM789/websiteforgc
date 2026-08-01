@@ -2,8 +2,9 @@
 
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Star, Quote, CheckCircle2, MessageCircle, Sparkles } from "lucide-react";
+import { Quote, CheckCircle2, MessageCircle, Sparkles } from "lucide-react";
 import { TESTIMONIALS, SALON_INFO } from "@/data/salonData";
+import { GoldenStar } from "@/components/GoldenStar";
 
 export default function TestimonialsSection() {
   const [selectedFilter, setSelectedFilter] = useState<string>("All");
@@ -21,7 +22,7 @@ export default function TestimonialsSection() {
         {/* Section Title */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
-            <Star className="w-3.5 h-3.5 fill-brand-gold text-brand-gold" />
+            <GoldenStar className="w-3.5 h-3.5" />
             <span>Verified Customer Feedback</span>
           </div>
 
@@ -37,7 +38,7 @@ export default function TestimonialsSection() {
           <div className="pt-2 flex items-center justify-center gap-2">
             <div className="flex text-brand-gold">
               {[...Array(5)].map((_, i) => (
-                <Star key={i} className="w-4 h-4 fill-brand-gold" />
+                <GoldenStar key={i} className="w-4 h-4" />
               ))}
             </div>
             <span className="text-sm font-bold text-brand-dark">{SALON_INFO.googleRating} out of 5.0</span>
@@ -78,7 +79,7 @@ export default function TestimonialsSection() {
                 <div className="flex items-center justify-between">
                   <div className="flex text-brand-gold">
                     {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-brand-gold" />
+                      <GoldenStar key={i} className="w-4 h-4" />
                     ))}
                   </div>
                   <Quote className="w-8 h-8 text-brand-secondary/40 group-hover:text-brand-primary/30 transition-colors" />

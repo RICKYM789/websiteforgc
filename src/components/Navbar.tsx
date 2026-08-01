@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Phone, Calendar, Menu, X, Sparkles, GraduationCap, HeartHandshake } from "lucide-react";
+import { Phone, Calendar, Menu, X } from "lucide-react";
+import Image from "next/image";
 import { SALON_INFO } from "@/data/salonData";
 
 export default function Navbar() {
@@ -33,34 +34,44 @@ export default function Navbar() {
   return (
     <header
       className={`sticky top-0 z-50 transition-all duration-300 ${
-        isScrolled ? "glass-nav shadow-luxury py-3" : "bg-white/90 backdrop-blur-md py-4 border-b border-brand-accent/50"
-      }`}
+  isScrolled
+    ? "bg-[#2E2E2E] py-2 shadow-md border-b border-brand-accent/50 backdrop-blur-md"
+    : "bg-[#2C1810] backdrop-blur-md py-2 border-b border-brand-accent/50"
+}`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Brand Logo */}
-          <a href="#" className="group flex items-center gap-3">
-            <div className="w-10 h-10 rounded-full plum-gradient-bg flex items-center justify-center text-brand-gold shadow-md group-hover:scale-105 transition-transform">
-              <Sparkles className="w-5 h-5" />
-            </div>
-            <div>
-              <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-brand-dark block leading-tight">
-                Girls Corner
-              </span>
-              <span className="text-[10px] sm:text-xs font-sans tracking-widest text-brand-primary uppercase font-semibold block">
-                Beauty Salon & Makeover Studio
-              </span>
-            </div>
-          </a>
+      {/* Brand Logo */}
+<a href="#" className="flex items-center gap-2">
+  <div className="relative w-25 h-16 group-hover:scale-105 transition-transform">
+    <Image
+      src="/logo.png"
+      alt="Girls Corner Beauty Salon"
+      fill
+      priority
+      className="object-contain"
+    />
+  </div>
+
+  <div>
+    <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-[#D4AF37] block leading-tight">
+      Girls Corner
+    </span>
+
+    <span className="text-[10px] sm:text-xs font-sans tracking-widest text-[#E6B8A2] uppercase font-semibold block">
+      Beauty Salon & Makeover Studio
+    </span>
+  </div>
+</a>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center space-x-7">
+          <nav className="hidden lg:flex items-center justify-center flex-1 mx-7 space-x-6">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-sm font-medium text-brand-dark hover:text-brand-primary transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-gold hover:after:w-full after:transition-all after:duration-300"
-              >
+className="text-sm font-medium text-[#F5E6C8] hover:text-[#D4AF37] transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#D4AF37] hover:after:w-full after:transition-all after:duration-300"              >
                 {link.name}
               </a>
             ))}
@@ -70,7 +81,7 @@ export default function Navbar() {
           <div className="hidden sm:flex items-center space-x-3">
             <a
               href={`tel:${SALON_INFO.phone}`}
-              className="flex items-center gap-2 border border-brand-primary/30 hover:border-brand-primary text-brand-primary hover:bg-brand-accent/50 px-4 py-2 rounded-full text-xs font-semibold transition-all"
+              className="flex items-center gap-2 border border border-[#D4AF37]/30 text-[#EAD7D1]  hover:text-[#D4AF37] hover:border-[#D4AF37] px-4 py-2 rounded-full text-xs  font-semibold transition-all"
             >
               <Phone className="w-3.5 h-3.5" />
               <span>Call Studio</span>
@@ -78,7 +89,7 @@ export default function Navbar() {
 
             <a
               href="#contact"
-              className="flex items-center gap-2 plum-gradient-bg hover:opacity-95 text-white px-5 py-2.5 rounded-full text-xs font-semibold shadow-luxury hover:shadow-gold transition-all"
+              className="flex items-center gap-2 border border border-[#D4AF37]/30 text-[#EAD7D1]  hover:text-[#D4AF37] hover:border-[#D4AF37] px-4 py-2 rounded-full text-xs  font-semibold transition-all"
             >
               <Calendar className="w-3.5 h-3.5 text-brand-gold" />
               <span>Book Appointment</span>

@@ -33,7 +33,7 @@ export default function WhyChooseUs() {
     },
     {
       icon: Award,
-      title: "Govt-Recognized Academy Training",
+      title: "Best Academy Training",
       description: "Our academy provides hands-on client practice on live models with job placement support.",
     },
   ];

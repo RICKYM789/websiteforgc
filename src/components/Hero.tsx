@@ -3,19 +3,18 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Phone, MessageCircle, Star, Sparkles, Award, GraduationCap, CheckCircle2 } from "lucide-react";
+import { Phone, MessageCircle, Sparkles, Award, GraduationCap, CheckCircle2 } from "lucide-react";
 import { SALON_INFO } from "@/data/salonData";
+import { GoldenStar } from "@/components/GoldenStar";
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-brand-cream via-white to-brand-cream pt-10 pb-20 lg:pt-16 lg:pb-28">
-      {/* Decorative Blur Orbs */}
+<section className="relative overflow-hidden bg-gradient-to-b from-brand-cream via-white to-brand-cream pt-4 pb-10 lg:pt-8 lg:pb-12">      {/* Decorative Blur Orbs */}
       <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-secondary/20 blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-brand-accent blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-          
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-6 items-center">          
           {/* Left Hero Content */}
           <motion.div
             initial={{ opacity: 0, y: 25 }}
@@ -25,24 +24,21 @@ export default function Hero() {
           >
             {/* Top Rating & Specialization Badges */}
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
-              <span className="inline-flex items-center gap-1.5 bg-white border border-brand-secondary/40 shadow-sm px-3.5 py-1.5 rounded-full text-xs font-semibold text-brand-dark">
-                <Star className="w-3.5 h-3.5 fill-brand-gold text-brand-gold" />
-                <span>{SALON_INFO.googleRating}★ Rated on Google</span>
+              <span className="inline-flex items-center gap-1.5 bg-[#2C1810] border border-brand-secondary/40 shadow-sm px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#F4D03F]">
+                <GoldenStar className="w-3.5 h-3.5" />
+                <span>{SALON_INFO.googleRating} Rated on Google</span>
               </span>
 
-              <span className="inline-flex items-center gap-1.5 bg-brand-accent/80 border border-brand-secondary/30 px-3.5 py-1.5 rounded-full text-xs font-semibold text-brand-primary">
+              <span className="inline-flex items-center gap-1.5 bg-[#2C1810] border border-brand-secondary/30 px-3.5 py-1.5 rounded-full text-xs font-semibold text-brand-primary text-[#F4D03F]">
                 <Award className="w-3.5 h-3.5 text-brand-primary" />
                 <span>Palakkad's #1 Bridal Specialist</span>
               </span>
 
-              <span className="inline-flex items-center gap-1.5 bg-brand-dark text-brand-gold px-3.5 py-1.5 rounded-full text-xs font-medium">
-                <GraduationCap className="w-3.5 h-3.5" />
-                <span>Govt-Recognized Academy</span>
-              </span>
+              
             </div>
 
             {/* Main Headline */}
-            <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-brand-dark leading-[1.15]">
+            <h1 className="font-serif text-3xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-brand-dark leading-[1.15]">
               Bridal Makeovers That Make Your Special Day{" "}
               <span className="gold-gradient-text italic font-serif">Unforgettable</span>
             </h1>
@@ -68,7 +64,7 @@ export default function Hero() {
             </div>
 
             {/* CTA Buttons */}
-            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-7">
               <a
                 href={`https://wa.me/91${SALON_INFO.whatsapp}?text=${encodeURIComponent(SALON_INFO.whatsappMessage)}`}
                 target="_blank"
@@ -103,8 +99,7 @@ export default function Hero() {
           >
             <div className="relative mx-auto max-w-md lg:max-w-none">
               {/* Main Image Frame with Gold Border accent */}
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/5]">
-                <Image
+<div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[5/4]">                <Image
                   src="/hero.jpeg"
                   alt="Bridal Makeover Studio Palakkad - Girls Corner"
                   fill

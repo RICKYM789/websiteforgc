@@ -1,6 +1,5 @@
 import React from "react";
 import Navbar from "@/components/Navbar";
-import TopBar from "@/components/TopBar";
 import Hero from "@/components/Hero";
 import TrustBar from "@/components/TrustBar";
 import AboutSection from "@/components/AboutSection";
@@ -15,7 +14,6 @@ import ContactSection from "@/components/ContactSection";
 export default function HomePage() {
   return (
     <main className="min-h-screen bg-brand-cream">
-      <TopBar />
       <Navbar />
       <Hero />
       <TrustBar />

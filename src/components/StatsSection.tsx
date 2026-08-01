@@ -2,8 +2,9 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Users, Crown, GraduationCap, Star } from "lucide-react";
+import { Users, Crown, GraduationCap } from "lucide-react";
 import { SALON_INFO } from "@/data/salonData";
+import { GoldenStar } from "@/components/GoldenStar";
 
 export default function StatsSection() {
   const stats = [
@@ -25,7 +26,7 @@ export default function StatsSection() {
     {
       label: "Google Review Score",
       value: `${SALON_INFO.googleRating}★`,
-      icon: Star,
+      icon: GoldenStar,
     },
   ];
 
