@@ -3,6 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Sparkles, ShieldCheck, HeartHandshake, Eye, Award, CheckCircle2, Clock, Zap } from "lucide-react";
+import Tilt3D from "@/components/Tilt3D";
 
 export default function WhyChooseUs() {
   const reasons = [
@@ -39,23 +40,23 @@ export default function WhyChooseUs() {
   ];
 
   return (
-    <section className="py-20 bg-white relative overflow-hidden">
+    <section className="py-20 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Header content */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
+            <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 px-4 py-1.5 rounded-full text-xs font-bold text-brand-secondary uppercase tracking-widest">
               <Sparkles className="w-3.5 h-3.5" />
               <span>Why Women Trust Girls Corner</span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-dark leading-tight">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-cream leading-tight">
               Designed Around Your <span className="gold-gradient-text italic">Peace of Mind</span>
             </h2>
 
             <p className="text-sm sm:text-base text-brand-muted leading-relaxed font-sans">
-              We understand the anxiety brides and salon clients face: <em className="text-brand-dark font-medium font-serif">"Will I look like myself?" "Will my saree stay neat?" "Will the makeup last all night?"</em>
+              We understand the anxiety brides and salon clients face: <em className="text-brand-cream font-medium font-serif">"Will I look like myself?" "Will my saree stay neat?" "Will the makeup last all night?"</em>
             </p>
 
             <p className="text-xs sm:text-sm text-brand-muted leading-relaxed">
@@ -84,17 +85,21 @@ export default function WhyChooseUs() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: idx * 0.1 }}
-                  className="p-6 rounded-2xl bg-brand-cream/80 hover:bg-white border border-brand-secondary/30 hover:shadow-luxury transition-all duration-300 group"
+                  className="[perspective:1000px]"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-white border border-brand-secondary/40 flex items-center justify-center text-brand-primary shadow-sm group-hover:scale-110 group-hover:bg-brand-primary group-hover:text-brand-gold transition-all duration-300 mb-4">
-                    <IconComponent className="w-5 h-5" />
-                  </div>
-                  <h3 className="font-serif text-base font-bold text-brand-dark group-hover:text-brand-primary transition-colors">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs text-brand-muted mt-2 leading-relaxed">
-                    {item.description}
-                  </p>
+                  <Tilt3D intensity={10}>
+                    <div className="p-6 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 hover:shadow-luxury transition-all duration-300 group h-full">
+                      <div className="w-10 h-10 rounded-xl bg-brand-primary/20 border border-brand-secondary/20 flex items-center justify-center text-brand-secondary shadow-sm group-hover:scale-110 group-hover:bg-brand-primary group-hover:text-brand-gold transition-all duration-300 mb-4">
+                        <IconComponent className="w-5 h-5" />
+                      </div>
+                      <h3 className="font-serif text-base font-bold text-brand-cream group-hover:text-brand-secondary transition-colors">
+                        {item.title}
+                      </h3>
+                      <p className="text-xs text-brand-muted mt-2 leading-relaxed">
+                        {item.description}
+                      </p>
+                    </div>
+                  </Tilt3D>
                 </motion.div>
               );
             })}

@@ -17,7 +17,7 @@ const config: Config = {
           gold: "#FFB300",
           goldLight: "#FFD54F",
           dark: "#1A1A2E",
-          muted: "#6B7280",
+          muted: "#D8B8C6",
           cream: "#FFF5F7",
         },
       },

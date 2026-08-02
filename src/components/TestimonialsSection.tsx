@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Quote, CheckCircle2, MessageCircle, Sparkles } from "lucide-react";
 import { TESTIMONIALS, SALON_INFO } from "@/data/salonData";
 import { GoldenStar } from "@/components/GoldenStar";
+import Tilt3D from "@/components/Tilt3D";
 
 export default function TestimonialsSection() {
   const [selectedFilter, setSelectedFilter] = useState<string>("All");
@@ -16,17 +17,17 @@ export default function TestimonialsSection() {
     : TESTIMONIALS.filter((t) => t.serviceCategory === selectedFilter);
 
   return (
-    <section id="testimonials" className="py-20 bg-white relative overflow-hidden">
+    <section id="testimonials" className="py-20 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Title */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
+          <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 px-4 py-1.5 rounded-full text-xs font-bold text-brand-secondary uppercase tracking-widest">
             <GoldenStar className="w-3.5 h-3.5" />
             <span>Verified Customer Feedback</span>
           </div>
 
-          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-dark">
+          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-cream">
             Stories of Joy & <span className="gold-gradient-text italic">Confidence</span>
           </h2>
 
@@ -41,7 +42,7 @@ export default function TestimonialsSection() {
                 <GoldenStar key={i} className="w-4 h-4" />
               ))}
             </div>
-            <span className="text-sm font-bold text-brand-dark">{SALON_INFO.googleRating} out of 5.0</span>
+            <span className="text-sm font-bold text-brand-cream">{SALON_INFO.googleRating} out of 5.0</span>
             <span className="text-xs text-brand-muted">({SALON_INFO.googleReviewCount}+ Verified Reviews)</span>
           </div>
         </div>
@@ -55,7 +56,7 @@ export default function TestimonialsSection() {
               className={`px-4 py-1.5 rounded-full text-xs font-semibold transition-all ${
                 selectedFilter === opt
                   ? "plum-gradient-bg text-white shadow-sm"
-                  : "bg-brand-cream text-brand-dark hover:bg-brand-accent/60 border border-brand-secondary/20"
+                  : "bg-white/5 text-brand-cream hover:bg-white/10 border border-white/10"
               }`}
             >
               {opt}
@@ -72,44 +73,48 @@ export default function TestimonialsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: idx * 0.1 }}
-              className="bg-brand-cream/60 rounded-3xl p-8 border border-brand-secondary/30 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col justify-between relative group"
+              className="[perspective:1000px]"
             >
-              <div className="space-y-4">
-                {/* Rating & Quote Icon */}
-                <div className="flex items-center justify-between">
-                  <div className="flex text-brand-gold">
-                    {[...Array(testimonial.rating)].map((_, i) => (
-                      <GoldenStar key={i} className="w-4 h-4" />
-                    ))}
+              <Tilt3D intensity={8}>
+                <div className="bg-white/5 rounded-3xl p-8 border border-white/10 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col justify-between relative group h-full">
+                  <div className="space-y-4">
+                    {/* Rating & Quote Icon */}
+                    <div className="flex items-center justify-between">
+                      <div className="flex text-brand-gold">
+                        {[...Array(testimonial.rating)].map((_, i) => (
+                          <GoldenStar key={i} className="w-4 h-4" />
+                        ))}
+                      </div>
+                      <Quote className="w-8 h-8 text-brand-secondary/40 group-hover:text-brand-secondary/70 transition-colors" />
+                    </div>
+
+                    {/* Comment Text */}
+                    <p className="text-sm text-brand-cream leading-relaxed font-sans italic">
+                      "{testimonial.comment}"
+                    </p>
                   </div>
-                  <Quote className="w-8 h-8 text-brand-secondary/40 group-hover:text-brand-primary/30 transition-colors" />
-                </div>
 
-                {/* Comment Text */}
-                <p className="text-sm text-brand-dark leading-relaxed font-sans italic">
-                  "{testimonial.comment}"
-                </p>
-              </div>
+                  {/* Client Info Footer */}
+                  <div className="pt-6 mt-6 border-t border-white/10 flex items-center justify-between">
+                    <div>
+                      <h4 className="font-serif font-bold text-brand-cream text-base">
+                        {testimonial.name}
+                      </h4>
+                      <p className="text-xs text-brand-muted">
+                        {testimonial.role} • <span className="text-brand-secondary">{testimonial.location}</span>
+                      </p>
+                    </div>
 
-              {/* Client Info Footer */}
-              <div className="pt-6 mt-6 border-t border-brand-secondary/20 flex items-center justify-between">
-                <div>
-                  <h4 className="font-serif font-bold text-brand-dark text-base">
-                    {testimonial.name}
-                  </h4>
-                  <p className="text-xs text-brand-muted">
-                    {testimonial.role} • <span className="text-brand-primary">{testimonial.location}</span>
-                  </p>
+                    <div className="text-right">
+                      <span className="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-300 bg-emerald-900/50 px-2 py-0.5 rounded-full">
+                        <CheckCircle2 className="w-3 h-3" />
+                        <span>Verified</span>
+                      </span>
+                      <p className="text-[10px] text-brand-muted mt-0.5">{testimonial.serviceCategory}</p>
+                    </div>
+                  </div>
                 </div>
-
-                <div className="text-right">
-                  <span className="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
-                    <CheckCircle2 className="w-3 h-3" />
-                    <span>Verified</span>
-                  </span>
-                  <p className="text-[10px] text-brand-muted mt-0.5">{testimonial.serviceCategory}</p>
-                </div>
-              </div>
+              </Tilt3D>
             </motion.div>
           ))}
         </div>

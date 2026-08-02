@@ -24,17 +24,17 @@ export default function GallerySection() {
     : GALLERY_ITEMS.filter((item) => item.category === selectedCategory);
 
   return (
-    <section id="gallery" className="py-20 bg-brand-cream/60 relative overflow-hidden">
+    <section id="gallery" className="py-20 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Title */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
+          <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 px-4 py-1.5 rounded-full text-xs font-bold text-brand-secondary uppercase tracking-widest">
             <ImageIcon className="w-3.5 h-3.5" />
             <span>Our Visual Showcase</span>
           </div>
 
-          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-dark">
+          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-cream">
             Real Transformations & <span className="gold-gradient-text italic">Artistry Portfolio</span>
           </h2>
 
@@ -52,7 +52,7 @@ export default function GallerySection() {
               className={`px-4 sm:px-5 py-2 rounded-full text-xs font-semibold transition-all duration-300 ${
                 selectedCategory === cat.id
                   ? "plum-gradient-bg text-white shadow-md"
-                  : "bg-white text-brand-dark hover:bg-brand-accent/50 border border-brand-secondary/30"
+                  : "bg-white/5 text-brand-cream hover:bg-white/10 border border-white/10"
               }`}
             >
               {cat.label}
@@ -76,17 +76,17 @@ export default function GallerySection() {
                   exit={{ opacity: 0, scale: 0.9 }}
                   transition={{ duration: 0.4 }}
                   onClick={() => setActiveModalImage(item)}
-                  className="group relative h-80 rounded-3xl overflow-hidden cursor-pointer bg-white shadow-sm hover:shadow-luxury border border-brand-secondary/20"
+                  className="group relative h-80 rounded-3xl overflow-hidden cursor-pointer bg-white/5 shadow-sm hover:shadow-luxury border border-white/10"
                 >
                   <Image
                     src={item.image}
                     alt={item.title}
                     fill
-                    className="object-cover group-hover:scale-110 transition-transform duration-700"
+                    className="object-cover object-top group-hover:scale-110 transition-transform duration-700"
                     sizes="(max-width: 768px) 100vw, 400px"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-brand-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                  
+
                   {/* Overlay Details */}
                   <div className="absolute inset-0 p-6 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <div className="flex justify-end">
@@ -118,7 +118,7 @@ export default function GallerySection() {
       {/* Image Modal Lightbox */}
       {activeModalImage && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
-          <div className="relative max-w-4xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-300">
+          <div className="relative max-w-4xl w-full bg-[#2A1420] rounded-3xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-300">
             <button
               onClick={() => setActiveModalImage(null)}
               className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/50 text-white flex items-center justify-center hover:bg-black transition-colors"
@@ -132,17 +132,17 @@ export default function GallerySection() {
                   src={activeModalImage.image}
                   alt={activeModalImage.title}
                   fill
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
 
-              <div className="md:col-span-5 p-8 flex flex-col justify-between space-y-6 bg-white">
+              <div className="md:col-span-5 p-8 flex flex-col justify-between space-y-6 bg-[#2A1420]">
                 <div className="space-y-4">
                   <span className="inline-block plum-gradient-bg text-white px-3 py-1 rounded-full text-xs font-semibold">
                     {activeModalImage.category.toUpperCase()}
                   </span>
 
-                  <h3 className="font-serif text-2xl font-bold text-brand-dark">
+                  <h3 className="font-serif text-2xl font-bold text-brand-cream">
                     {activeModalImage.title}
                   </h3>
 
@@ -150,7 +150,7 @@ export default function GallerySection() {
                     {activeModalImage.description}
                   </p>
 
-                  <div className="p-4 rounded-xl bg-brand-cream border border-brand-secondary/30 text-xs text-brand-dark">
+                  <div className="p-4 rounded-xl bg-white/5 border border-white/10 text-xs text-brand-cream">
                     <strong>Studio Guarantee:</strong> 100% authentic client makeover crafted at Girls Corner Beauty Salon & Makeover Studio in Palakkad.
                   </div>
                 </div>

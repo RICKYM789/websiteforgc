@@ -19,17 +19,17 @@ export default function ServicesSection() {
   const filteredServices = SERVICES.filter((s) => s.category === activeTab);
 
   return (
-    <section id="services" className="py-20 bg-brand-cream/60 relative overflow-hidden">
+    <section id="services" className="py-20 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
+          <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 px-4 py-1.5 rounded-full text-xs font-bold text-brand-secondary uppercase tracking-widest">
             <Sparkles className="w-3.5 h-3.5" />
             <span>Curated Luxury Offerings</span>
           </div>
 
-          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-dark">
+          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-cream">
             Our Signature <span className="gold-gradient-text italic">Services & Courses</span>
           </h2>
 
@@ -40,7 +40,7 @@ export default function ServicesSection() {
 
         {/* Category Navigation Tabs */}
         <div className="mt-10 flex justify-center">
-          <div className="inline-flex flex-wrap items-center justify-center bg-white p-1.5 rounded-2xl shadow-sm border border-brand-secondary/30 gap-1 sm:gap-2">
+          <div className="inline-flex flex-wrap items-center justify-center bg-white/5 p-1.5 rounded-2xl border border-white/10 gap-1 sm:gap-2">
             {tabs.map((tab) => {
               const IconComp = tab.icon;
               const isActive = activeTab === tab.id;
@@ -51,7 +51,7 @@ export default function ServicesSection() {
                   className={`flex items-center gap-2 px-4 sm:px-6 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-300 ${
                     isActive
                       ? "plum-gradient-bg text-white shadow-md"
-                      : "text-brand-dark hover:text-brand-primary hover:bg-brand-accent/40"
+                      : "text-brand-cream hover:text-brand-secondary hover:bg-white/10"
                   }`}
                 >
                   <IconComp className={`w-4 h-4 ${isActive ? "text-brand-gold" : "text-brand-primary"}`} />
@@ -76,15 +76,15 @@ export default function ServicesSection() {
               {filteredServices.map((service) => (
                 <div
                   key={service.id}
-                  className="bg-white rounded-3xl overflow-hidden border border-brand-secondary/25 shadow-sm hover:shadow-luxury transition-all duration-500 flex flex-col group"
+                  className="bg-white/5 rounded-3xl overflow-hidden border border-white/10 shadow-sm hover:shadow-luxury transition-all duration-500 flex flex-col group"
                 >
                   {/* Image Header */}
-                  <div className="relative h-56 w-full overflow-hidden bg-brand-cream">
+                  <div className="relative h-56 w-full overflow-hidden bg-[#2A1420]">
                     <Image
                       src={service.image}
                       alt={service.name}
                       fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-700"
+                      className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
                       sizes="(max-width: 768px) 100vw, 400px"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-transparent to-transparent" />
@@ -97,8 +97,8 @@ export default function ServicesSection() {
                     )}
 
                     {service.duration && (
-                      <span className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-brand-dark px-2.5 py-1 rounded-full text-[11px] font-semibold flex items-center gap-1 shadow-sm">
-                        <Clock className="w-3 h-3 text-brand-primary" />
+                      <span className="absolute top-4 right-4 bg-black/40 backdrop-blur-sm text-brand-cream px-2.5 py-1 rounded-full text-[11px] font-semibold flex items-center gap-1 shadow-sm">
+                        <Clock className="w-3 h-3 text-brand-secondary" />
                         <span>{service.duration}</span>
                       </span>
                     )}
@@ -124,7 +124,7 @@ export default function ServicesSection() {
                       <div className="space-y-1.5 pt-1">
                         <p className="text-[11px] font-bold uppercase text-brand-primary tracking-wider">Key Highlights:</p>
                         {service.benefits.map((b, i) => (
-                          <div key={i} className="flex items-start gap-2 text-xs text-brand-dark">
+                          <div key={i} className="flex items-start gap-2 text-xs text-brand-cream">
                             <Check className="w-3.5 h-3.5 text-brand-gold shrink-0 mt-0.5" />
                             <span>{b}</span>
                           </div>
@@ -132,15 +132,15 @@ export default function ServicesSection() {
                       </div>
 
                       {/* Ideal Customer Fit */}
-                      <div className="bg-brand-accent/50 p-2.5 rounded-xl border border-brand-secondary/20">
-                        <p className="text-[11px] text-brand-dark">
-                          <strong className="text-brand-primary">Ideal for:</strong> {service.idealFor}
+                      <div className="bg-brand-primary/10 p-2.5 rounded-xl border border-brand-secondary/20">
+                        <p className="text-[11px] text-brand-cream">
+                          <strong className="text-brand-secondary">Ideal for:</strong> {service.idealFor}
                         </p>
                       </div>
                     </div>
 
                     {/* Direct WhatsApp CTA Button */}
-                    <div className="pt-2 border-t border-brand-cream">
+                    <div className="pt-2 border-t border-white/10">
                       <a
                         href={`https://wa.me/91${SALON_INFO.whatsapp}?text=${encodeURIComponent(
                           `Hi Girls Corner! I am interested in inquiring/booking "${service.name}". Please share package details and available dates.`

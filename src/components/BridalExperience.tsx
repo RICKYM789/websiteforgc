@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { Sparkles, CalendarCheck, Palette, Sparkle, Crown, Heart, CheckCircle2, MessageCircle } from "lucide-react";
 import { SALON_INFO } from "@/data/salonData";
+import Tilt3D from "@/components/Tilt3D";
 
 export default function BridalExperience() {
   const steps = [
@@ -47,7 +48,7 @@ export default function BridalExperience() {
   ];
 
   return (
-    <section id="bridal" className="py-20 plum-gradient-bg text-white relative overflow-hidden">
+    <section id="bridal" className="text-white relative overflow-hidden">
       {/* Decorative Orbs */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-brand-secondary/10 rounded-full blur-3xl pointer-events-none" />
@@ -56,10 +57,7 @@ export default function BridalExperience() {
         
         {/* Section Title */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-brand-gold/30 px-4 py-1.5 rounded-full text-xs font-bold text-brand-gold uppercase tracking-widest">
-            <Crown className="w-3.5 h-3.5" />
-            <span>The Signature Bridal Journey</span>
-          </div>
+          
 
           <h2 className="font-serif text-3xl sm:text-5xl font-bold text-white">
             Your Seamless <span className="gold-gradient-text italic font-serif">Bridal Makeover Experience</span>
@@ -81,31 +79,35 @@ export default function BridalExperience() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
-                className="bg-white/10 backdrop-blur-md rounded-3xl p-6 border border-white/15 hover:border-brand-gold/50 hover:bg-white/15 transition-all duration-300 group flex flex-col justify-between"
+                className="[perspective:1000px]"
               >
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <span className="font-serif text-3xl font-bold gold-gradient-text">
-                      {step.num}
-                    </span>
-                    <div className="w-10 h-10 rounded-xl bg-white/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold group-hover:scale-110 transition-transform">
-                      <IconComponent className="w-5 h-5" />
+                <Tilt3D intensity={8}>
+                <div className="bg-white/10 backdrop-blur-md rounded-3xl p-6 border border-white/15 hover:border-brand-gold/50 hover:bg-white/15 transition-all duration-300 group flex flex-col justify-between h-full">
+                  <div className="space-y-4">
+                    <div className="flex items-center justify-between">
+                      <span className="font-serif text-3xl font-bold gold-gradient-text">
+                        {step.num}
+                      </span>
+                      <div className="w-10 h-10 rounded-xl bg-white/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold group-hover:scale-110 transition-transform">
+                        <IconComponent className="w-5 h-5" />
+                      </div>
                     </div>
+
+                    <h3 className="font-serif text-xl font-bold text-white group-hover:text-brand-gold transition-colors">
+                      {step.title}
+                    </h3>
+
+                    <p className="text-xs text-gray-300 leading-relaxed font-sans">
+                      {step.desc}
+                    </p>
                   </div>
 
-                  <h3 className="font-serif text-xl font-bold text-white group-hover:text-brand-gold transition-colors">
-                    {step.title}
-                  </h3>
-
-                  <p className="text-xs text-gray-300 leading-relaxed font-sans">
-                    {step.desc}
-                  </p>
+                  <div className="pt-4 mt-4 border-t border-white/10 flex items-center gap-1.5 text-[11px] font-semibold text-brand-gold">
+                    <CheckCircle2 className="w-3.5 h-3.5" />
+                    <span>Girls Corner Assurance Guarantee</span>
+                  </div>
                 </div>
-
-                <div className="pt-4 mt-4 border-t border-white/10 flex items-center gap-1.5 text-[11px] font-semibold text-brand-gold">
-                  <CheckCircle2 className="w-3.5 h-3.5" />
-                  <span>Girls Corner Assurance Guarantee</span>
-                </div>
+                </Tilt3D>
               </motion.div>
             );
           })}

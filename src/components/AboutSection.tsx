@@ -8,7 +8,7 @@ import { SALON_INFO } from "@/data/salonData";
 
 export default function AboutSection() {
   return (
-    <section id="about" className="py-20 bg-white relative overflow-hidden">
+    <section id="about" className="py-20 relative overflow-hidden" >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
@@ -26,25 +26,14 @@ export default function AboutSection() {
                   src="/about-main.jpeg"
                   alt="Girls Corner Studio Story"
                   fill
-                  className="object-cover"
+                  className="object-cover object-top"
                   sizes="(max-width: 768px) 100vw, 450px"
                 />
               </div>
 
-              {/* Inset Decorative Image Card */}
-              <div className="absolute -bottom-8 -right-6 w-44 sm:w-52 aspect-square rounded-2xl overflow-hidden border-4 border-white shadow-luxury hidden sm:block">
-                <Image
-                  src="/about-accent.jpeg"
-                  alt="Hairstyling Artistry"
-                  fill
-                  className="object-cover"
-                  sizes="200px"
-                />
-              </div>
-
               {/* Badge Overlay */}
-              <div className="absolute top-6 left-6 glass-card px-4 py-3 rounded-2xl shadow-md border border-white/60">
-                <p className="text-xs font-bold text-brand-dark flex items-center gap-1.5">
+              <div className="absolute top-6 left-6 glass-card px-4 py-3 rounded-2xl shadow-md border border-white/10">
+                <p className="text-xs font-bold text-brand-cream flex items-center gap-1.5">
                   <MapPin className="w-4 h-4 text-brand-gold" />
                   <span>NS Tower, Palakkad</span>
                 </p>
@@ -61,18 +50,15 @@ export default function AboutSection() {
             transition={{ duration: 0.6 }}
             className="lg:col-span-7 space-y-6"
           >
-            <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Our Authentic Brand Story</span>
-            </div>
+          
 
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-dark leading-tight">
+            <h2 className="font-serif text-2xl sm:text-2xl lg:text-2xl font-bold text-brand-cream leading-tight">
               Where Passion for Beauty Meets{" "}
               <span className="gold-gradient-text italic">Unrivaled Artistry</span>
             </h2>
 
-            <p className="text-base text-brand-muted leading-relaxed font-sans">
-              Located conveniently at NS Tower near Victoria College in Palakkad, <strong className="text-brand-dark">Girls Corner Beauty Salon and Makeover Studio</strong> was born out of a simple, powerful belief: <em className="text-brand-primary">every woman deserves to feel confident, celebrated, and radiantly beautiful on her most cherished days.</em>
+            <p className="text-sm text-base text-brand-muted leading-relaxed font-sans">
+              Located conveniently at NS Tower near Victoria College in Palakkad, <strong className="text-brand-cream">Girls Corner Beauty Salon and Makeover Studio</strong> was born out of a simple, powerful belief: <em className="text-brand-secondary">every woman deserves to feel confident, celebrated, and radiantly beautiful on her most cherished days.</em>
             </p>
 
             <p className="text-sm text-brand-muted leading-relaxed">
@@ -81,8 +67,8 @@ export default function AboutSection() {
 
             {/* Core Values / Features */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-              <div className="p-4 rounded-xl bg-brand-cream border border-brand-secondary/30">
-                <div className="flex items-center gap-2 font-serif font-bold text-brand-dark text-base mb-1">
+              <div className="p-4 rounded-xl bg-white/5 border border-white/10">
+                <div className="flex items-center gap-2 font-serif font-bold text-brand-cream text-base mb-1">
                   <Heart className="w-4 h-4 text-brand-primary" />
                   <span>Tailored Personal Attention</span>
                 </div>
@@ -91,8 +77,8 @@ export default function AboutSection() {
                 </p>
               </div>
 
-              <div className="p-4 rounded-xl bg-brand-cream border border-brand-secondary/30">
-                <div className="flex items-center gap-2 font-serif font-bold text-brand-dark text-base mb-1">
+              <div className="p-4 rounded-xl bg-white/5 border border-white/10">
+                <div className="flex items-center gap-2 font-serif font-bold text-brand-cream text-base mb-1">
                   <Award className="w-4 h-4 text-brand-gold" />
                   <span>Academy Mentorship</span>
                 </div>
@@ -103,7 +89,7 @@ export default function AboutSection() {
             </div>
 
             {/* Quote Box */}
-            <div className="p-5 rounded-2xl bg-brand-accent/50 border-l-4 border-brand-primary text-xs sm:text-sm text-brand-dark italic font-serif leading-relaxed">
+            <div className="p-5 rounded-2xl bg-brand-primary/10 border-l-4 border-brand-primary text-xs sm:text-sm text-brand-cream italic font-serif leading-relaxed">
               "Our mission is not to alter how you look, but to accentuate the natural beauty and inner confidence that make you uniquely you."
             </div>
 
@@ -115,14 +101,7 @@ export default function AboutSection() {
               >
                 Explore All Services
               </a>
-              <a
-                href={`https://wa.me/91${SALON_INFO.whatsapp}?text=${encodeURIComponent("Hi! I would like to book a consultation at Girls Corner Salon.")}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs font-semibold text-brand-primary hover:text-brand-dark flex items-center gap-1.5 transition-colors"
-              >
-                <span>Chat with Senior Stylist →</span>
-              </a>
+              
             </div>
 
           </motion.div>

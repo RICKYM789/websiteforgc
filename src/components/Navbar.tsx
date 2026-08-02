@@ -100,7 +100,7 @@ className="text-sm font-medium text-[#F5E6C8] hover:text-[#D4AF37] transition-co
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle Navigation Menu"
-            className="lg:hidden text-brand-dark p-2 rounded-lg hover:bg-brand-accent/50 transition-colors"
+            className="lg:hidden text-brand-cream p-2 rounded-lg hover:bg-white/10 transition-colors"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -109,14 +109,14 @@ className="text-sm font-medium text-[#F5E6C8] hover:text-[#D4AF37] transition-co
 
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-white border-b border-brand-accent shadow-xl px-4 pt-4 pb-6 mt-3 space-y-4 animate-in slide-in-from-top duration-300">
+        <div className="lg:hidden bg-[#2A1420] border-b border-brand-accent shadow-xl px-4 pt-4 pb-6 mt-3 space-y-4 animate-in slide-in-from-top duration-300">
           <div className="flex flex-col space-y-3">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="text-base font-medium text-brand-dark hover:text-brand-primary py-2 px-3 rounded-lg hover:bg-brand-accent/40 transition-colors"
+                className="text-base font-medium text-brand-cream hover:text-brand-secondary py-2 px-3 rounded-lg hover:bg-white/10 transition-colors"
               >
                 {link.name}
               </a>
@@ -127,7 +127,7 @@ className="text-sm font-medium text-[#F5E6C8] hover:text-[#D4AF37] transition-co
             <a
               href={`tel:${SALON_INFO.phone}`}
               onClick={() => setMobileMenuOpen(false)}
-              className="flex items-center justify-center gap-2 border border-brand-primary text-brand-primary py-2.5 rounded-xl font-semibold text-sm"
+              className="flex items-center justify-center gap-2 border border-brand-secondary text-brand-secondary py-2.5 rounded-xl font-semibold text-sm"
             >
               <Phone className="w-4 h-4" />
               <span>Call Studio ({SALON_INFO.phone})</span>

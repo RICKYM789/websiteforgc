@@ -5,21 +5,22 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { GraduationCap, Award, BookOpen, Users, CheckCircle, ArrowRight, MessageCircle, Sparkles } from "lucide-react";
 import { COURSES, SALON_INFO } from "@/data/salonData";
+import Tilt3D from "@/components/Tilt3D";
 
 export default function BeautyAcademySection() {
   return (
-    <section id="academy" className="py-20 bg-white relative overflow-hidden">
+    <section id="academy" className="py-20 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-8 space-y-4">
-            <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
+            <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 px-4 py-1.5 rounded-full text-xs font-bold text-brand-secondary uppercase tracking-widest">
               <GraduationCap className="w-4 h-4" />
               <span>Girls Corner Beauty Academy</span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-dark">
+            <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-cream">
               Launch Your Career with <span className="gold-gradient-text italic">Certified Beauty Training</span>
             </h2>
 
@@ -42,40 +43,40 @@ export default function BeautyAcademySection() {
         </div>
 
         {/* Academy Key Highlights Bar */}
-        <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 p-6 rounded-2xl bg-brand-cream border border-brand-secondary/30">
+        <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 p-6 rounded-2xl bg-white/5 border border-white/10">
           <div className="text-center space-y-1">
-            <p className="font-serif text-2xl font-bold text-brand-primary">100%</p>
-            <p className="text-xs text-brand-dark font-medium">Practical Live Model Practice</p>
+            <p className="font-serif text-2xl font-bold text-brand-secondary">100%</p>
+            <p className="text-xs text-brand-cream font-medium">Practical Live Model Practice</p>
           </div>
           <div className="text-center space-y-1">
-            <p className="font-serif text-2xl font-bold text-brand-primary">450+</p>
-            <p className="text-xs text-brand-dark font-medium">Successful Graduates</p>
+            <p className="font-serif text-2xl font-bold text-brand-secondary">450+</p>
+            <p className="text-xs text-brand-cream font-medium">Successful Graduates</p>
           </div>
           <div className="text-center space-y-1">
-            <p className="font-serif text-2xl font-bold text-brand-primary">Govt-Recognized</p>
-            <p className="text-xs text-brand-dark font-medium">Official Certification</p>
+            <p className="font-serif text-2xl font-bold text-brand-secondary">Govt-Recognized</p>
+            <p className="text-xs text-brand-cream font-medium">Official Certification</p>
           </div>
           <div className="text-center space-y-1">
-            <p className="font-serif text-2xl font-bold text-brand-primary">Placement</p>
-            <p className="text-xs text-brand-dark font-medium">Career & Studio Support</p>
+            <p className="font-serif text-2xl font-bold text-brand-secondary">Placement</p>
+            <p className="text-xs text-brand-cream font-medium">Career & Studio Support</p>
           </div>
         </div>
 
         {/* Course Cards Grid */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
           {COURSES.map((course) => (
+            <Tilt3D key={course.id} intensity={10}>
             <div
-              key={course.id}
-              className="bg-white rounded-3xl overflow-hidden border border-brand-secondary/30 shadow-sm hover:shadow-luxury transition-all duration-500 flex flex-col justify-between group"
+              className="bg-white/5 rounded-3xl overflow-hidden border border-white/10 shadow-sm hover:shadow-luxury transition-all duration-500 flex flex-col justify-between group h-full"
             >
               <div>
                 {/* Course Header Image */}
-                <div className="relative h-48 w-full overflow-hidden bg-brand-cream">
+                <div className="relative h-48 w-full overflow-hidden bg-[#2A1420]">
                   <Image
                     src={course.image}
                     alt={course.title}
                     fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-700"
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
                     sizes="(max-width: 768px) 100vw, 400px"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent" />
@@ -89,7 +90,7 @@ export default function BeautyAcademySection() {
 
                 {/* Course Content */}
                 <div className="p-6 space-y-4">
-                  <h3 className="font-serif text-xl font-bold text-brand-dark group-hover:text-brand-primary transition-colors">
+                  <h3 className="font-serif text-xl font-bold text-brand-cream group-hover:text-brand-secondary transition-colors">
                     {course.title}
                   </h3>
 
@@ -98,7 +99,7 @@ export default function BeautyAcademySection() {
                     <p className="text-[11px] font-bold uppercase tracking-wider text-brand-primary">Syllabus Highlights:</p>
                     <ul className="space-y-1.5">
                       {course.modules.slice(0, 4).map((mod, i) => (
-                        <li key={i} className="flex items-start gap-2 text-xs text-brand-dark">
+                        <li key={i} className="flex items-start gap-2 text-xs text-brand-cream">
                           <BookOpen className="w-3.5 h-3.5 text-brand-gold shrink-0 mt-0.5" />
                           <span>{mod}</span>
                         </li>
@@ -107,11 +108,11 @@ export default function BeautyAcademySection() {
                   </div>
 
                   {/* Highlights */}
-                  <div className="bg-brand-accent/50 p-3 rounded-xl border border-brand-secondary/20 space-y-1">
-                    <p className="text-[11px] font-bold text-brand-primary">Student Benefits:</p>
+                  <div className="bg-brand-primary/10 p-3 rounded-xl border border-brand-secondary/20 space-y-1">
+                    <p className="text-[11px] font-bold text-brand-secondary">Student Benefits:</p>
                     {course.highlights.map((h, i) => (
-                      <p key={i} className="text-[11px] text-brand-dark flex items-center gap-1.5">
-                        <CheckCircle className="w-3 h-3 text-emerald-600 shrink-0" />
+                      <p key={i} className="text-[11px] text-brand-cream flex items-center gap-1.5">
+                        <CheckCircle className="w-3 h-3 text-emerald-400 shrink-0" />
                         <span>{h}</span>
                       </p>
                     ))}
@@ -133,6 +134,7 @@ export default function BeautyAcademySection() {
                 </a>
               </div>
             </div>
+            </Tilt3D>
           ))}
         </div>
 

@@ -13,7 +13,7 @@ import ContactSection from "@/components/ContactSection";
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen bg-brand-cream">
+    <main className="min-h-screen bg-gradient-to-br from-[#241019] via-[#331526] to-[#451B33]">
       <Navbar />
       <Hero />
       <TrustBar />

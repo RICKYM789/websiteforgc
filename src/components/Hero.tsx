@@ -9,9 +9,9 @@ import { GoldenStar } from "@/components/GoldenStar";
 
 export default function Hero() {
   return (
-<section className="relative overflow-hidden bg-gradient-to-b from-brand-cream via-white to-brand-cream pt-4 pb-10 lg:pt-8 lg:pb-12">      {/* Decorative Blur Orbs */}
-      <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-secondary/20 blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-brand-accent blur-3xl pointer-events-none" />
+<section className="relative overflow-hidden pt-4 pb-10 lg:pt-8 lg:pb-12">      {/* Decorative Blur Orbs */}
+      <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-primary/25 blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-brand-gold/15 blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-6 items-center">          
@@ -38,14 +38,17 @@ export default function Hero() {
             </div>
 
             {/* Main Headline */}
-            <h1 className="font-serif text-3xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-brand-dark leading-[1.15]">
+            <h1 className="font-serif text-2xl sm:text-2xl lg:text-2xl font-bold tracking-tight text-brand-cream leading-[1.15]">
               Bridal Makeovers That Make Your Special Day{" "}
-              <span className="gold-gradient-text italic font-serif">Unforgettable</span>
+              <span className="relative inline-block shine-sweep">
+                <span className="gold-gradient-text italic font-serif">Unforgettable</span>
+                <span aria-hidden className="shine-bar" />
+              </span>
             </h1>
 
             {/* Subheadline */}
-            <p className="text-base sm:text-lg text-brand-muted max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans">
-              Welcome to <strong className="text-brand-dark font-semibold">Girls Corner Beauty Salon & Makeover Studio</strong> in Palakkad. We combine expert artistry, skin-first hygiene, and bespoke styling so you look radiant, natural, and timelessly elegant.
+            <p className="text-base sm:text-lg text-brand-cream/70 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans">
+              Welcome to <strong className="text-brand-cream font-semibold">Girls Corner Beauty Salon & Makeover Studio</strong> in Palakkad. We combine expert artistry, skin-first hygiene, and bespoke styling so you look radiant, natural, and timelessly elegant.
             </p>
 
             {/* Highlighted Psychology Bullet Points */}
@@ -56,7 +59,7 @@ export default function Hero() {
                 "Expert Silk Saree Draping & Hair Design",
                 "Certified Professional Beautician Academy",
               ].map((item, idx) => (
-                <div key={idx} className="flex items-center gap-2 text-xs sm:text-sm font-medium text-brand-dark">
+                <div key={idx} className="flex items-center gap-2 text-xs sm:text-sm font-medium text-brand-cream">
                   <CheckCircle2 className="w-4 h-4 text-brand-gold shrink-0" />
                   <span>{item}</span>
                 </div>
@@ -64,30 +67,9 @@ export default function Hero() {
             </div>
 
             {/* CTA Buttons */}
-            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-7">
-              <a
-                href={`https://wa.me/91${SALON_INFO.whatsapp}?text=${encodeURIComponent(SALON_INFO.whatsappMessage)}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-4 rounded-full font-semibold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5"
-              >
-                <MessageCircle className="w-5 h-5" />
-                <span>WhatsApp Bridal Inquiry</span>
-              </a>
+            
 
-              <a
-                href={`tel:${SALON_INFO.phone}`}
-                className="w-full sm:w-auto flex items-center justify-center gap-3 border-2 border-brand-primary text-brand-primary hover:bg-brand-primary hover:text-white px-8 py-3.5 rounded-full font-semibold text-sm sm:text-base transition-all"
-              >
-                <Phone className="w-5 h-5" />
-                <span>Call Studio Now ({SALON_INFO.phone})</span>
-              </a>
-            </div>
-
-            {/* Location & Trust note */}
-            <p className="text-xs text-brand-muted pt-1">
-              📍 1st Floor, NS Tower, Opp. Pazhayakotta Masjid, Near Victoria College, Palakkad
-            </p>
+            
           </motion.div>
 
           {/* Right Hero Showcase Cards & Image */}
@@ -104,7 +86,7 @@ export default function Hero() {
                   alt="Bridal Makeover Studio Palakkad - Girls Corner"
                   fill
                   priority
-                  className="object-cover hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-top hover:scale-105 transition-transform duration-700"
                   sizes="(max-width: 768px) 100vw, 500px"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/60 via-transparent to-transparent" />
@@ -121,7 +103,7 @@ export default function Hero() {
                     <Sparkles className="w-5 h-5 text-brand-dark" />
                   </div>
                   <div>
-                    <p className="text-xs font-bold text-brand-dark">1,200+ Brides</p>
+                    <p className="text-xs font-bold text-brand-cream">1,200+ Brides</p>
                     <p className="text-[11px] text-brand-muted">Styled for their special day in Kerala</p>
                   </div>
                 </div>
@@ -138,7 +120,7 @@ export default function Hero() {
                     <GraduationCap className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="text-xs font-bold text-brand-dark">Beauty Academy</p>
+                    <p className="text-xs font-bold text-brand-cream">Beauty Academy</p>
                     <p className="text-[11px] text-brand-muted">450+ Certified Alumni</p>
                   </div>
                 </div>

@@ -7,8 +7,8 @@
   }
   
   body {
-    background-color: #FFF5F7;
-    color: #1A1A2E;
+    background-color: #241019;
+    color: #FFF5F7;
     overflow-x: hidden;
   }
 
@@ -19,14 +19,14 @@
 
 /* Custom Luxury Glassmorphism & Utilities */
 .glass-card {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(46, 23, 38, 0.65);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 128, 171, 0.3);
 }
 
 .glass-nav {
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(36, 16, 25, 0.92);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(233, 30, 99, 0.1);
@@ -36,6 +36,58 @@
   background: linear-gradient(135deg, #FFB300 0%, #FFD54F 50%, #FF8F00 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+@keyframes gold-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gold-gradient-text-animated {
+  background: linear-gradient(90deg, #E91E63, #FF80AB, #F48FB1, #FF80AB, #E91E63);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gold-shimmer 2.5s ease-in-out infinite;
+  filter: drop-shadow(0 0 8px rgba(233, 30, 99, 0.25));
+}
+
+.shine-sweep {
+  overflow: hidden;
+}
+
+@keyframes shine-sweep-anim {
+  0% {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  60%, 100% {
+    transform: translateX(320%) skewX(-20deg);
+  }
+}
+
+.shine-sweep .shine-bar {
+  position: absolute;
+  top: -10%;
+  bottom: -10%;
+  width: 40%;
+  left: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 128, 171, 0.8) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  mix-blend-mode: overlay;
+  pointer-events: none;
+  animation: shine-sweep-anim 2.8s ease-in-out infinite;
 }
 
 .gold-gradient-bg {
@@ -51,10 +103,10 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #FFF5F7;
+  background: #241019;
 }
 ::-webkit-scrollbar-thumb {
-  background: #FF80AB;
+  background: #7A2B4E;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
