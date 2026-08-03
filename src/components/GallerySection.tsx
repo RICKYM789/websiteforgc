@@ -63,7 +63,7 @@ export default function GallerySection() {
 
         {/* Carousel Gallery (single-row) */}
         <div className="mt-10">
-          <HorizontalCarousel autoPlay autoPlayInterval={2000}>
+          <HorizontalCarousel autoPlay autoPlayInterval={4000}>
             {filteredItems.map((item) => (
               <div key={item.id} className="px-2">
                 <motion.div

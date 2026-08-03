@@ -73,7 +73,7 @@ export default function ServicesSection() {
               exit={{ opacity: 0, y: -15 }}
               transition={{ duration: 0.3 }}
             >
-              <HorizontalCarousel autoPlay autoPlayInterval={2000}>
+              <HorizontalCarousel autoPlay autoPlayInterval={4000}>
                 {filteredServices.map((service) => (
                   <div
                     key={service.id}
