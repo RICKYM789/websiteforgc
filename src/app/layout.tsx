@@ -40,6 +40,7 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://girlscornerpalakkad.com"),
   title: "Girls Corner Beauty Salon & Bridal Makeup Studio | Palakkad",
   description:
     "Girls Corner Beauty Salon & Makeover Studio in Palakkad. Bridal makeup, hair styling, beauty treatments, saree draping, nail art, and beautician academy courses.",
@@ -50,13 +51,23 @@ export const metadata: Metadata = {
     "Beautician Academy Palakkad",
     "Hair Styling Palakkad",
   ],
+  alternates: {
+    canonical: "https://girlscornerpalakkad.com",
+  },
   openGraph: {
     title: "Girls Corner Beauty Salon & Bridal Makeup Studio | Palakkad",
     description:
       "Girls Corner Beauty Salon & Makeover Studio in Palakkad. Bridal makeup, hair styling, beauty treatments, saree draping, nail art, and beautician academy courses.",
     type: "website",
     locale: "en_IN",
-    images: ["/bridal-makeup-salon-palakkad-hero.jpeg"],
+    images: [
+      {
+        url: "https://girlscornerpalakkad.com/bridal-makeup-salon-palakkad-hero.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Girls Corner Beauty Salon Bridal Makeup Studio Palakkad",
+      },
+    ],
   },
 };
 

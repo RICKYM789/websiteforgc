@@ -102,7 +102,7 @@ export const SERVICES: ServiceItem[] = [
     idealFor: "Brides seeking an authentic, regal, and photogenic wedding look",
     duration: "3 - 4 Hours",
     popular: true,
-    image: "/gallery-3.jpeg",
+    image: "/bridal-makeup-palakkad.jpeg",
   },
   {
     id: "wedding-makeup",
@@ -114,7 +114,7 @@ export const SERVICES: ServiceItem[] = [
     idealFor: "Traditional Kerala & South Indian weddings",
     duration: "2.5 Hours",
     popular: true,
-    image: "/WhatsApp Image 2026-08-01 at 12.21.36 PM (2).jpeg",
+    image: "/hd-wedding-makeup-palakkad.jpeg",
   },
   {
     id: "reception-makeup",
@@ -125,7 +125,7 @@ export const SERVICES: ServiceItem[] = [
     benefits: ["Luminous dewy skin enhancement", "Dramatic or romantic eye makeup options", "Lehenga/gown drape assistance"],
     idealFor: "Evening wedding receptions & gala celebrations",
     duration: "2 Hours",
-    image: "/gallery-2.jpeg",
+    image: "/reception-makeup-palakkad.jpeg",
   },
   {
     id: "trial-makeup",
@@ -136,7 +136,7 @@ export const SERVICES: ServiceItem[] = [
     benefits: ["Skin sensitivity test", "Full outfit & jewelry consultation", "Side-by-side look testing"],
     idealFor: "Brides wanting peace of mind prior to booking wedding day makeup",
     duration: "1.5 Hours",
-    image: "/party (2).jpeg",
+    image: "/party-makeup-palakkad.jpeg",
   },
   {
     id: "saree-draping",
@@ -147,7 +147,7 @@ export const SERVICES: ServiceItem[] = [
     benefits: ["Ironed crisp pleats & pin-less look feel", "Multiple traditional & modern draping styles", "Stays secure through heavy dance & movements"],
     idealFor: "Brides, bridesmaids, and event guests",
     duration: "30 Mins",
-    image: "/saree-draping.jpeg",
+    image: "/saree-draping-palakkad.jpeg",
   },
   {
     id: "bridal-hairstyling",
@@ -158,7 +158,7 @@ export const SERVICES: ServiceItem[] = [
     benefits: ["Hair extension volume blending", "Fresh flower (Gajra) & hair jewelry placement", "Humidity-resistant hold finish"],
     idealFor: "Brides seeking secure and photogenic wedding hair",
     duration: "1 Hour",
-    image: "/bridail-hairstyle.jpeg",
+    image: "/bridal-hairstyle-palakkad.jpeg",
   },
 
   // Hair Services
@@ -172,7 +172,7 @@ export const SERVICES: ServiceItem[] = [
     idealFor: "Frizzy, dull, curly, or color-damaged hair",
     duration: "2.5 - 3.5 Hours",
     popular: true,
-    image: "/keratine-transformation.jpeg",
+    image: "/keratin-hair-smoothening-palakkad.jpeg",
   },
   {
     id: "hair-styling-cuts",
@@ -183,7 +183,7 @@ export const SERVICES: ServiceItem[] = [
     benefits: ["Personalized face shape assessment", "Scalp massage & wash included", "Styling advice for daily maintenance"],
     idealFor: "Women, working professionals, and students",
     duration: "45 Mins",
-    image: "/haircut.jpeg",
+    image: "/haircut-styling-palakkad.jpeg",
   },
   {
     id: "hair-coloring",
@@ -194,7 +194,7 @@ export const SERVICES: ServiceItem[] = [
     benefits: ["Ammonia-free gentle formulations", "Custom ombre, balayage, or global grey coverage", "Color locking gloss treatment included"],
     idealFor: "Anyone wanting a fresh modern hair look",
     duration: "2 Hours",
-    image: "/haircolor.jpeg",
+    image: "/hair-coloring-palakkad.jpeg",
   },
 
   // Beauty & Party Services
@@ -208,7 +208,7 @@ export const SERVICES: ServiceItem[] = [
     idealFor: "Engagement brides, relatives, and event attendees",
     duration: "1.5 Hours",
     popular: true,
-    image: "/party.jpeg",
+    image: "/party-makeup-palakkad.jpeg",
   },
   {
     id: "nail-art-care",
@@ -219,7 +219,7 @@ export const SERVICES: ServiceItem[] = [
     benefits: ["Non-chipping gel gloss formula", "Custom hand-drawn nail art designs", "Cuticle therapy & hand massage"],
     idealFor: "Brides, students, and fashion lovers",
     duration: "1 Hour",
-    image: "/nail (2).jpeg",
+    image: "/nail-art-palakkad.jpeg",
   },
 
   // Beauty Academy
@@ -233,7 +233,7 @@ export const SERVICES: ServiceItem[] = [
     idealFor: "Beginners, career seekers, and aspiring beauty entrepreneurs",
     duration: "3 Months (Flexible batches)",
     popular: true,
-    image: "/academy (2).jpeg",
+    image: "/beautician-diploma-course-palakkad.jpeg",
   },
   {
     id: "master-bridal-makeup-course",
@@ -245,7 +245,7 @@ export const SERVICES: ServiceItem[] = [
     idealFor: "Makeup artists seeking advanced bridal specialization",
     duration: "1 Month (Intensive)",
     popular: true,
-    image: "/hd-makup.jpeg",
+    image: "/hd-makeup-course-palakkad.jpeg",
   },
 ];
 
@@ -301,42 +301,42 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "g1",
     title: "Kerala Muhurtham Bridal Radiance",
     category: "bridal",
-    image: "/about-accent.jpeg",
+    image: "/kerala-muhurtham-bridal-radiance-palakkad.jpeg",
     description: "Classic gold Kanchipuram bridal makeover with jasmine hair braid and HD skin finish.",
   },
   {
     id: "g2",
     title: "Contemporary Reception Glam",
     category: "bridal",
-    image: "/gallery-1.jpeg",
+    image: "/bridal-makeup-palakkad.jpeg",
     description: "Soft romantic eyeshadow with dewy highlight tone for evening lehenga look.",
   },
   {
     id: "g3",
     title: "Silky Smooth Keratin Transformation",
     category: "transformations",
-    image: "/keratine-transformation.jpeg" ,
+    image: "/party-makeup-palakkad.jpeg",
     description: "High-shine hair treatment result eliminating deep frizzy texture.",
   },
   {
     id: "g4",
     title: "Academy Hands-On Makeup Workshop",
     category: "academy",
-    image: "/kerela-mugurtham.jpeg",
+    image: "/academy-workshop-palakkad.jpeg",
     description: "Student beauty aspirants practicing precision contouring under senior guidance.",
   },
   {
     id: "g5",
     title: "Elegant Saree Draping & Jewelry Setting",
     category: "transformations",
-    image: "/sareedrapingandjewllery.jpeg",
+    image: "/saree-draping-jewelry-palakkad.jpeg",
     description: "Precision pleating and waist-band anchoring for effortless bridal posture.",
   },
   {
     id: "g6",
     title: "Designer Bridal Gel Nail Extensions",
     category: "salon",
-    image: "/transformation.jpeg",
+    image: "/nail-art-transformation-palakkad.jpeg",
     description: "Soft pink chrome gel extensions adorned with subtle gold foil accents.",
   },
   {
@@ -376,7 +376,7 @@ export const COURSES: CourseItem[] = [
     duration: "3 Months",
     level: "Beginner to Intermediate",
     certification: "Certified Beautician Diploma",
-    image: "/acadamey.jpeg",
+    image: "/beautician-diploma-course-palakkad.jpeg",
     modules: [
       "Skin Science & Skin Type Analysis",
       "Organic & Medical Facial Therapies",
@@ -398,7 +398,7 @@ export const COURSES: CourseItem[] = [
     duration: "1 Month",
     level: "Advanced Professional",
     certification: "Master Bridal Makeup Specialist",
-    image: "/hd-makup.jpeg",
+    image: "/hd-makeup-course-palakkad.jpeg",
     modules: [
       "Color Theory, Undertone Matching & Concealing",
       "HD Airbrush & Sweat-proof Waterproofing Secrets",
@@ -420,7 +420,7 @@ export const COURSES: CourseItem[] = [
     duration: "2 Weeks",
     level: "All Skill Levels",
     certification: "Nail Art Technician Certificate",
-    image: "/nail (2).jpeg",
+    image: "/nail-art-palakkad.jpeg",
     modules: [
       "Nail Anatomy, Preparation & Sanitation",
       "Acrylic & Gel Extension Application",

@@ -78,7 +78,7 @@ export default function Hero() {
             <div className="relative mx-auto max-w-md lg:max-w-none">
               {/* Main Image Frame with Gold Border accent */}
 <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[5/4]">                <Image
-                  src="/hero.jpeg"
+                  src="/bridal-makeup-salon-palakkad-hero.jpeg"
                   alt="Bridal Makeover Studio Palakkad - Girls Corner"
                   fill
                   priority
