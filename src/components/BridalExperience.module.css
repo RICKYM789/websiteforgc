@@ -1,0 +1,57 @@
+.bridalSection {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(20,12,8,0.55), rgba(10,6,4,0.85)), #080404;
+  color: #f6e9da;
+}
+
+.contentWrapper {
+  position: relative;
+  z-index: 10;
+}
+
+.fireflies {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.firefly {
+  position: absolute;
+  width: var(--size, 6px);
+  height: var(--size, 6px);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle at 40% 30%, #fff8c6 0%, #ffd54d 35%, rgba(212,175,55,0.15) 60%, transparent 100%);
+  filter: drop-shadow(0 0 6px rgba(212,175,55,0.6));
+  opacity: var(--opacity, 0.9);
+  animation: float var(--duration, 8s) ease-in-out var(--delay, 0s) infinite alternate;
+}
+
+.firefly::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(var(--size, 6px) * 6);
+  height: calc(var(--size, 6px) * 6);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212,175,55,0.18) 0%, rgba(212,175,55,0.06) 30%, transparent 60%);
+  opacity: 0.9;
+  pointer-events: none;
+  animation: pulse var(--duration, 8s) ease-in-out var(--delay, 0s) infinite alternate;
+}
+
+@keyframes float {
+  0% { transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, 0px))) scale(1); }
+  50% { transform: translate(calc(-50% + var(--dx-mid, 10px)), calc(-50% + var(--dy-mid, -12px))) scale(1.15); }
+  100% { transform: translate(calc(-50% + var(--dx-end, -6px)), calc(-50% + var(--dy-end, 6px))) scale(0.95); }
+}
+
+@keyframes pulse {
+  0% { opacity: 0.15; transform: translate(-50%, -50%) scale(0.6); }
+  50% { opacity: 0.6; transform: translate(-50%, -50%) scale(1); }
+  100% { opacity: 0.12; transform: translate(-50%, -50%) scale(1.2); }
+}

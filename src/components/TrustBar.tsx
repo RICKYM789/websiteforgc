@@ -37,13 +37,13 @@ export default function TrustBar() {
             return (
               <Tilt3D key={idx} intensity={8}>
                 <div
-                  className="flex items-start gap-4 p-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition-all duration-300 group h-full"
+                  className="flex items-start gap-4 p-4 rounded-2xl rose-card hover:brightness-95 border border-brand-secondary/20 transition-all duration-300 group h-full"
                 >
-                  <div className="w-12 h-12 rounded-xl plum-gradient-bg flex items-center justify-center text-brand-gold shrink-0 shadow-md group-hover:scale-110 transition-transform">
+                  <div className="w-12 h-12 rounded-xl bg-white/40 flex items-center justify-center text-brand-dark shrink-0 shadow-md group-hover:scale-110 transition-transform">
                     <IconComp className="w-6 h-6" />
                   </div>
                   <div>
-                    <h3 className="font-serif text-base font-bold text-brand-cream group-hover:text-brand-secondary transition-colors">
+                    <h3 className="font-serif text-base font-bold text-brand-dark group-hover:text-brand-primary transition-colors">
                       {pillar.title}
                     </h3>
                     <p className="text-xs text-brand-muted mt-1 leading-relaxed">

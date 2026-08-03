@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Sparkles, Maximize2, X, Image as ImageIcon } from "lucide-react";
+import HorizontalCarousel from "./HorizontalCarousel";
 import { GALLERY_ITEMS, GalleryItem, SALON_INFO } from "@/data/salonData";
 
 export default function GallerySection() {
@@ -29,12 +30,12 @@ export default function GallerySection() {
         
         {/* Section Title */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 px-4 py-1.5 rounded-full text-xs font-bold text-brand-secondary uppercase tracking-widest">
+          <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
             <ImageIcon className="w-3.5 h-3.5" />
             <span>Our Visual Showcase</span>
           </div>
 
-          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-cream">
+          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-dark">
             Real Transformations & <span className="gold-gradient-text italic">Artistry Portfolio</span>
           </h2>
 
@@ -52,7 +53,7 @@ export default function GallerySection() {
               className={`px-4 sm:px-5 py-2 rounded-full text-xs font-semibold transition-all duration-300 ${
                 selectedCategory === cat.id
                   ? "plum-gradient-bg text-white shadow-md"
-                  : "bg-white/5 text-brand-cream hover:bg-white/10 border border-white/10"
+                  : "bg-white text-brand-dark hover:bg-brand-accent/50 border border-brand-secondary/30"
               }`}
             >
               {cat.label}
@@ -60,37 +61,33 @@ export default function GallerySection() {
           ))}
         </div>
 
-        {/* Masonry Image Grid */}
+        {/* Carousel Gallery (single-row) */}
         <div className="mt-12">
-          <motion.div
-            layout
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
-          >
-            <AnimatePresence>
-              {filteredItems.map((item) => (
+          <HorizontalCarousel>
+            {filteredItems.map((item) => (
+              <div key={item.id} className="px-2">
                 <motion.div
-                  key={item.id}
                   layout
-                  initial={{ opacity: 0, scale: 0.9 }}
+                  initial={{ opacity: 0, scale: 0.95 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.9 }}
-                  transition={{ duration: 0.4 }}
+                  transition={{ duration: 0.35 }}
                   onClick={() => setActiveModalImage(item)}
-                  className="group relative h-80 rounded-3xl overflow-hidden cursor-pointer bg-white/5 shadow-sm hover:shadow-luxury border border-white/10"
+                  className="group relative h-80 rounded-3xl overflow-hidden cursor-pointer rose-card shadow-sm hover:shadow-luxury border border-brand-secondary/20"
                 >
                   <Image
                     src={item.image}
                     alt={item.title}
                     fill
-                    className="object-cover object-top group-hover:scale-110 transition-transform duration-700"
+                    style={{ objectPosition: '50% 35%' }}
+                    className="object-cover group-hover:scale-110 transition-transform duration-700"
                     sizes="(max-width: 768px) 100vw, 400px"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-brand-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-white/90 via-white/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                   {/* Overlay Details */}
                   <div className="absolute inset-0 p-6 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <div className="flex justify-end">
-                      <span className="w-9 h-9 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white">
+                      <span className="w-9 h-9 rounded-full bg-white/70 backdrop-blur-md flex items-center justify-center text-brand-dark">
                         <Maximize2 className="w-4 h-4" />
                       </span>
                     </div>
@@ -99,18 +96,18 @@ export default function GallerySection() {
                       <span className="inline-block gold-gradient-bg text-brand-dark px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider mb-1">
                         {item.category}
                       </span>
-                      <h3 className="font-serif text-lg font-bold text-white">
+                      <h3 className="font-serif text-lg font-bold text-brand-dark">
                         {item.title}
                       </h3>
-                      <p className="text-xs text-gray-200 mt-1 line-clamp-2">
+                      <p className="text-xs text-brand-muted mt-1 line-clamp-2">
                         {item.description}
                       </p>
                     </div>
                   </div>
                 </motion.div>
-              ))}
-            </AnimatePresence>
-          </motion.div>
+              </div>
+            ))}
+          </HorizontalCarousel>
         </div>
 
       </div>
@@ -118,7 +115,7 @@ export default function GallerySection() {
       {/* Image Modal Lightbox */}
       {activeModalImage && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
-          <div className="relative max-w-4xl w-full bg-[#2A1420] rounded-3xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-300">
+          <div className="relative max-w-4xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-300">
             <button
               onClick={() => setActiveModalImage(null)}
               className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/50 text-white flex items-center justify-center hover:bg-black transition-colors"
@@ -132,17 +129,17 @@ export default function GallerySection() {
                   src={activeModalImage.image}
                   alt={activeModalImage.title}
                   fill
-                  className="object-cover object-top"
+                  className="object-cover object-center"
                 />
               </div>
 
-              <div className="md:col-span-5 p-8 flex flex-col justify-between space-y-6 bg-[#2A1420]">
+              <div className="md:col-span-5 p-8 flex flex-col justify-between space-y-6 rose-card">
                 <div className="space-y-4">
-                  <span className="inline-block plum-gradient-bg text-white px-3 py-1 rounded-full text-xs font-semibold">
+                  <span className="inline-block gold-gradient-bg text-brand-dark px-3 py-1 rounded-full text-xs font-semibold">
                     {activeModalImage.category.toUpperCase()}
                   </span>
 
-                  <h3 className="font-serif text-2xl font-bold text-brand-cream">
+                  <h3 className="font-serif text-2xl font-bold text-brand-dark">
                     {activeModalImage.title}
                   </h3>
 
@@ -150,7 +147,7 @@ export default function GallerySection() {
                     {activeModalImage.description}
                   </p>
 
-                  <div className="p-4 rounded-xl bg-white/5 border border-white/10 text-xs text-brand-cream">
+                  <div className="p-4 rounded-xl bg-white/50 border border-brand-secondary/30 text-xs text-brand-dark">
                     <strong>Studio Guarantee:</strong> 100% authentic client makeover crafted at Girls Corner Beauty Salon & Makeover Studio in Palakkad.
                   </div>
                 </div>

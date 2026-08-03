@@ -10,15 +10,13 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
+    const el = document.getElementById("site-main");
+    if (!el) return;
     const handleScroll = () => {
-      if (window.scrollY > 20) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
-      }
+      setIsScrolled(el.scrollTop > 20);
     };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    el.addEventListener("scroll", handleScroll);
+    return () => el.removeEventListener("scroll", handleScroll);
   }, []);
 
   const navLinks = [
@@ -33,10 +31,10 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-all duration-300 ${
+      className={`relative z-50 shrink-0 transition-all duration-300 ${
   isScrolled
-    ? "bg-[#2E2E2E] py-2 shadow-md border-b border-brand-accent/50 backdrop-blur-md"
-    : "bg-[#2C1810] backdrop-blur-md py-2 border-b border-brand-accent/50"
+    ? "bg-[#3E2723]/95 backdrop-blur-md py-2 shadow-md border-b border-[#D4AF37]/20"
+    : "bg-[#3E2723]/90 backdrop-blur-md py-2 border-b border-[#D4AF37]/20"
 }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -59,7 +57,7 @@ export default function Navbar() {
       Girls Corner
     </span>
 
-    <span className="text-[10px] sm:text-xs font-sans tracking-widest text-[#E6B8A2] uppercase font-semibold block">
+    <span className="text-[10px] sm:text-xs font-sans tracking-widest text-[#E3C9A8] uppercase font-semibold block">
       Beauty Salon & Makeover Studio
     </span>
   </div>
@@ -81,7 +79,7 @@ className="text-sm font-medium text-[#F5E6C8] hover:text-[#D4AF37] transition-co
           <div className="hidden sm:flex items-center space-x-3">
             <a
               href={`tel:${SALON_INFO.phone}`}
-              className="flex items-center gap-2 border border border-[#D4AF37]/30 text-[#EAD7D1]  hover:text-[#D4AF37] hover:border-[#D4AF37] px-4 py-2 rounded-full text-xs  font-semibold transition-all"
+              className="flex items-center gap-2 border border-[#D4AF37]/40 text-[#F5E6C8] hover:text-[#D4AF37] hover:border-[#D4AF37] px-4 py-2 rounded-full text-xs font-semibold transition-all"
             >
               <Phone className="w-3.5 h-3.5" />
               <span>Call Studio</span>
@@ -89,7 +87,7 @@ className="text-sm font-medium text-[#F5E6C8] hover:text-[#D4AF37] transition-co
 
             <a
               href="#contact"
-              className="flex items-center gap-2 border border border-[#D4AF37]/30 text-[#EAD7D1]  hover:text-[#D4AF37] hover:border-[#D4AF37] px-4 py-2 rounded-full text-xs  font-semibold transition-all"
+              className="flex items-center gap-2 border border-[#D4AF37]/40 text-[#F5E6C8] hover:text-[#D4AF37] hover:border-[#D4AF37] px-4 py-2 rounded-full text-xs font-semibold transition-all"
             >
               <Calendar className="w-3.5 h-3.5 text-brand-gold" />
               <span>Book Appointment</span>
@@ -100,7 +98,7 @@ className="text-sm font-medium text-[#F5E6C8] hover:text-[#D4AF37] transition-co
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle Navigation Menu"
-            className="lg:hidden text-brand-cream p-2 rounded-lg hover:bg-white/10 transition-colors"
+            className="lg:hidden text-[#F5E6C8] p-2 rounded-lg hover:bg-white/10 transition-colors"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -109,25 +107,25 @@ className="text-sm font-medium text-[#F5E6C8] hover:text-[#D4AF37] transition-co
 
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#2A1420] border-b border-brand-accent shadow-xl px-4 pt-4 pb-6 mt-3 space-y-4 animate-in slide-in-from-top duration-300">
+        <div className="lg:hidden bg-[#3E2723] border-b border-[#D4AF37]/20 shadow-xl px-4 pt-4 pb-6 mt-3 space-y-4 animate-in slide-in-from-top duration-300">
           <div className="flex flex-col space-y-3">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="text-base font-medium text-brand-cream hover:text-brand-secondary py-2 px-3 rounded-lg hover:bg-white/10 transition-colors"
+                className="text-base font-medium text-[#F5E6C8] hover:text-[#D4AF37] py-2 px-3 rounded-lg hover:bg-white/5 transition-colors"
               >
                 {link.name}
               </a>
             ))}
           </div>
 
-          <div className="pt-4 border-t border-brand-accent/60 flex flex-col space-y-2">
+          <div className="pt-4 border-t border-[#D4AF37]/20 flex flex-col space-y-2">
             <a
               href={`tel:${SALON_INFO.phone}`}
               onClick={() => setMobileMenuOpen(false)}
-              className="flex items-center justify-center gap-2 border border-brand-secondary text-brand-secondary py-2.5 rounded-xl font-semibold text-sm"
+              className="flex items-center justify-center gap-2 border border-[#D4AF37]/50 text-[#F5E6C8] hover:text-[#D4AF37] py-2.5 rounded-xl font-semibold text-sm"
             >
               <Phone className="w-4 h-4" />
               <span>Call Studio ({SALON_INFO.phone})</span>
@@ -136,9 +134,9 @@ className="text-sm font-medium text-[#F5E6C8] hover:text-[#D4AF37] transition-co
             <a
               href="#contact"
               onClick={() => setMobileMenuOpen(false)}
-              className="flex items-center justify-center gap-2 plum-gradient-bg text-white py-2.5 rounded-xl font-semibold text-sm shadow-md"
+              className="flex items-center justify-center gap-2 gold-gradient-bg text-brand-dark py-2.5 rounded-xl font-semibold text-sm shadow-md"
             >
-              <Calendar className="w-4 h-4 text-brand-gold" />
+              <Calendar className="w-4 h-4 text-brand-dark" />
               <span>Book Appointment</span>
             </a>
           </div>

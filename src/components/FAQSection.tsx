@@ -31,12 +31,12 @@ export default function FAQSection() {
         
         {/* Section Header */}
         <div className="text-center space-y-4">
-          <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 px-4 py-1.5 rounded-full text-xs font-bold text-brand-secondary uppercase tracking-widest">
+          <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
             <HelpCircle className="w-3.5 h-3.5" />
             <span>Got Questions? We Have Answers</span>
           </div>
 
-          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-cream">
+          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-dark">
             Frequently Asked <span className="gold-gradient-text italic">Questions</span>
           </h2>
 
@@ -57,7 +57,7 @@ export default function FAQSection() {
               className={`px-4 py-2 rounded-full text-xs font-semibold transition-all ${
                 activeCategory === cat.id
                   ? "plum-gradient-bg text-white shadow-sm"
-                  : "bg-white/5 text-brand-cream hover:bg-white/10 border border-white/10"
+                  : "bg-white text-brand-dark hover:bg-brand-accent/50 border border-brand-secondary/30"
               }`}
             >
               {cat.label}
@@ -72,16 +72,16 @@ export default function FAQSection() {
             return (
               <div
                 key={faq.id}
-                className="bg-white/5 rounded-2xl border border-white/10 shadow-sm overflow-hidden transition-all duration-300"
+                className="rose-card rounded-2xl border border-brand-secondary/30 shadow-sm overflow-hidden transition-all duration-300"
               >
                 <button
                   onClick={() => toggleFaq(faq.id)}
                   className="w-full text-left p-6 flex items-center justify-between gap-4 focus:outline-none"
                 >
-                  <span className="font-serif text-base sm:text-lg font-bold text-brand-cream hover:text-brand-secondary transition-colors">
+                  <span className="font-serif text-base sm:text-lg font-bold text-brand-dark hover:text-brand-primary transition-colors">
                     {faq.question}
                   </span>
-                  <div className={`w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-brand-secondary shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180 bg-brand-primary text-white" : ""}`}>
+                  <div className={`w-8 h-8 rounded-full bg-white/50 flex items-center justify-center text-brand-dark shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180 bg-[#3E2723] text-white" : ""}`}>
                     <ChevronDown className="w-4 h-4" />
                   </div>
                 </button>
@@ -95,7 +95,7 @@ export default function FAQSection() {
                       transition={{ duration: 0.3 }}
                       className="overflow-hidden"
                     >
-                      <div className="p-6 pt-0 text-xs sm:text-sm text-brand-muted font-sans leading-relaxed border-t border-white/10 mt-1">
+                      <div className="p-6 pt-0 text-xs sm:text-sm text-brand-muted font-sans leading-relaxed border-t border-brand-cream mt-1">
                         {faq.answer}
                       </div>
                     </motion.div>
@@ -107,8 +107,8 @@ export default function FAQSection() {
         </div>
 
         {/* Still Have Questions CTA */}
-        <div className="mt-12 text-center p-8 bg-white/5 rounded-3xl border border-white/10 space-y-3 shadow-sm">
-          <h3 className="font-serif text-xl font-bold text-brand-cream">
+        <div className="mt-12 text-center p-8 rose-card rounded-3xl border border-brand-secondary/30 space-y-3 shadow-sm">
+          <h3 className="font-serif text-xl font-bold text-brand-dark">
             Have a Specific Question for Your Wedding or Hair Treatment?
           </h3>
           <p className="text-xs text-brand-muted font-sans">

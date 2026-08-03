@@ -24,12 +24,12 @@ export default function Hero() {
           >
             {/* Top Rating & Specialization Badges */}
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
-              <span className="inline-flex items-center gap-1.5 bg-[#2C1810] border border-brand-secondary/40 shadow-sm px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#F4D03F]">
+              <span className="inline-flex items-center gap-1.5 bg-white border border-[#D4AF37]/30 shadow-sm px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#D4AF37]">
                 <GoldenStar className="w-3.5 h-3.5" />
                 <span>{SALON_INFO.googleRating} Rated on Google</span>
               </span>
 
-              <span className="inline-flex items-center gap-1.5 bg-[#2C1810] border border-brand-secondary/30 px-3.5 py-1.5 rounded-full text-xs font-semibold text-brand-primary text-[#F4D03F]">
+              <span className="inline-flex items-center gap-1.5 bg-white border border-brand-secondary px-3.5 py-1.5 rounded-full text-xs font-semibold text-brand-primary">
                 <Award className="w-3.5 h-3.5 text-brand-primary" />
                 <span>Palakkad's #1 Bridal Specialist</span>
               </span>
@@ -38,7 +38,7 @@ export default function Hero() {
             </div>
 
             {/* Main Headline */}
-            <h1 className="font-serif text-2xl sm:text-2xl lg:text-2xl font-bold tracking-tight text-brand-cream leading-[1.15]">
+            <h1 className="font-serif text-2xl sm:text-2xl lg:text-2xl font-bold tracking-tight text-brand-dark leading-[1.15]">
               Bridal Makeovers That Make Your Special Day{" "}
               <span className="relative inline-block shine-sweep">
                 <span className="gold-gradient-text italic font-serif">Unforgettable</span>
@@ -47,8 +47,8 @@ export default function Hero() {
             </h1>
 
             {/* Subheadline */}
-            <p className="text-base sm:text-lg text-brand-cream/70 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans">
-              Welcome to <strong className="text-brand-cream font-semibold">Girls Corner Beauty Salon & Makeover Studio</strong> in Palakkad. We combine expert artistry, skin-first hygiene, and bespoke styling so you look radiant, natural, and timelessly elegant.
+            <p className="text-base sm:text-lg text-brand-muted max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans">
+              Welcome to <strong className="text-brand-dark font-semibold">Girls Corner Beauty Salon & Makeover Studio</strong> in Palakkad. We combine expert artistry, skin-first hygiene, and bespoke styling so you look radiant, natural, and timelessly elegant.
             </p>
 
             {/* Highlighted Psychology Bullet Points */}
@@ -59,7 +59,7 @@ export default function Hero() {
                 "Expert Silk Saree Draping & Hair Design",
                 "Certified Professional Beautician Academy",
               ].map((item, idx) => (
-                <div key={idx} className="flex items-center gap-2 text-xs sm:text-sm font-medium text-brand-cream">
+                <div key={idx} className="flex items-center gap-2 text-xs sm:text-sm font-medium text-brand-dark">
                   <CheckCircle2 className="w-4 h-4 text-brand-gold shrink-0" />
                   <span>{item}</span>
                 </div>
@@ -86,7 +86,7 @@ export default function Hero() {
                   alt="Bridal Makeover Studio Palakkad - Girls Corner"
                   fill
                   priority
-                  className="object-cover object-top hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-center hover:scale-105 transition-transform duration-700"
                   sizes="(max-width: 768px) 100vw, 500px"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/60 via-transparent to-transparent" />
@@ -103,7 +103,7 @@ export default function Hero() {
                     <Sparkles className="w-5 h-5 text-brand-dark" />
                   </div>
                   <div>
-                    <p className="text-xs font-bold text-brand-cream">1,200+ Brides</p>
+                    <p className="text-xs font-bold text-brand-dark">1,200+ Brides</p>
                     <p className="text-[11px] text-brand-muted">Styled for their special day in Kerala</p>
                   </div>
                 </div>
@@ -120,7 +120,7 @@ export default function Hero() {
                     <GraduationCap className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="text-xs font-bold text-brand-cream">Beauty Academy</p>
+                    <p className="text-xs font-bold text-brand-dark">Beauty Academy</p>
                     <p className="text-[11px] text-brand-muted">450+ Certified Alumni</p>
                   </div>
                 </div>

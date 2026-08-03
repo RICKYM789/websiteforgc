@@ -10,21 +10,30 @@ import GallerySection from "@/components/GallerySection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import FAQSection from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
+import BeautyAcademySection from "@/components/BeautyAcademySection";
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen bg-gradient-to-br from-[#241019] via-[#331526] to-[#451B33]">
+    <div className="h-dvh overflow-hidden flex flex-col bg-gradient-to-br from-[#F8EDEB] via-[#F1DEDB] to-[#E8D3D0]">
       <Navbar />
-      <Hero />
-      <TrustBar />
-      <AboutSection />
-      <StatsSection />
-      <ServicesSection />
-      <BridalExperience />
-      <GallerySection />
-      <TestimonialsSection />
-      <FAQSection />
-      <ContactSection />
-    </main>
+      <main
+        id="site-main"
+        className="flex-1 overflow-y-auto overflow-x-hidden scroll-smooth scroll-pt-24"
+      >
+        <Hero />
+        <TrustBar />
+        <AboutSection />
+        <StatsSection />
+        <ServicesSection />
+        <BridalExperience />
+        <BeautyAcademySection />
+        <GallerySection />
+        <TestimonialsSection />
+        <FAQSection />
+        <ContactSection />
+        <Footer />
+      </main>
+    </div>
   );
 }

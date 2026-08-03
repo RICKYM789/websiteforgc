@@ -46,24 +46,24 @@ export default function WhyChooseUs() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Header content */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 px-4 py-1.5 rounded-full text-xs font-bold text-brand-secondary uppercase tracking-widest">
+            <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
               <Sparkles className="w-3.5 h-3.5" />
               <span>Why Women Trust Girls Corner</span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-cream leading-tight">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-dark leading-tight">
               Designed Around Your <span className="gold-gradient-text italic">Peace of Mind</span>
             </h2>
 
             <p className="text-sm sm:text-base text-brand-muted leading-relaxed font-sans">
-              We understand the anxiety brides and salon clients face: <em className="text-brand-cream font-medium font-serif">"Will I look like myself?" "Will my saree stay neat?" "Will the makeup last all night?"</em>
+              We understand the anxiety brides and salon clients face: <em className="text-brand-dark font-medium font-serif">"Will I look like myself?" "Will my saree stay neat?" "Will the makeup last all night?"</em>
             </p>
 
             <p className="text-xs sm:text-sm text-brand-muted leading-relaxed">
               At Girls Corner Palakkad, we have perfected every stage of the beauty experience to turn those worries into absolute confidence.
             </p>
 
-            <div className="p-6 rounded-2xl plum-gradient-bg text-white space-y-3 shadow-luxury">
+            <div className="p-6 rounded-2xl bg-[#3E2723] text-white space-y-3 shadow-luxury">
               <p className="font-serif text-lg font-bold text-brand-gold flex items-center gap-2">
                 <Zap className="w-5 h-5" />
                 <span>Our Gold Standard Commitment</span>
@@ -88,11 +88,11 @@ export default function WhyChooseUs() {
                   className="[perspective:1000px]"
                 >
                   <Tilt3D intensity={10}>
-                    <div className="p-6 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 hover:shadow-luxury transition-all duration-300 group h-full">
-                      <div className="w-10 h-10 rounded-xl bg-brand-primary/20 border border-brand-secondary/20 flex items-center justify-center text-brand-secondary shadow-sm group-hover:scale-110 group-hover:bg-brand-primary group-hover:text-brand-gold transition-all duration-300 mb-4">
+                    <div className="p-6 rounded-2xl rose-card hover:brightness-95 border border-brand-secondary/30 hover:shadow-luxury transition-all duration-300 group h-full">
+                      <div className="w-10 h-10 rounded-xl bg-white border border-brand-secondary/40 flex items-center justify-center text-brand-primary shadow-sm group-hover:scale-110 group-hover:bg-[#3E2723] group-hover:text-white transition-all duration-300 mb-4">
                         <IconComponent className="w-5 h-5" />
                       </div>
-                      <h3 className="font-serif text-base font-bold text-brand-cream group-hover:text-brand-secondary transition-colors">
+                      <h3 className="font-serif text-base font-bold text-brand-dark group-hover:text-brand-primary transition-colors">
                         {item.title}
                       </h3>
                       <p className="text-xs text-brand-muted mt-2 leading-relaxed">

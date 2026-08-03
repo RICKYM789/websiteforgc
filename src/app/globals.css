@@ -7,8 +7,8 @@
   }
   
   body {
-    background-color: #241019;
-    color: #FFF5F7;
+    background-color: #F1DEDB;
+    color: #2D2D2D;
     overflow-x: hidden;
   }
 
@@ -19,21 +19,21 @@
 
 /* Custom Luxury Glassmorphism & Utilities */
 .glass-card {
-  background: rgba(46, 23, 38, 0.65);
+  background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 128, 171, 0.3);
+  border: 1px solid rgba(201, 133, 144, 0.3);
 }
 
 .glass-nav {
-  background: rgba(36, 16, 25, 0.92);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(233, 30, 99, 0.1);
+  border-bottom: 1px solid rgba(201, 133, 144, 0.15);
 }
 
 .gold-gradient-text {
-  background: linear-gradient(135deg, #FFB300 0%, #FFD54F 50%, #FF8F00 100%);
+  background: linear-gradient(135deg, #D4AF37 0%, #E9CF7A 50%, #B8962C 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -51,13 +51,13 @@
 }
 
 .gold-gradient-text-animated {
-  background: linear-gradient(90deg, #E91E63, #FF80AB, #F48FB1, #FF80AB, #E91E63);
+  background: linear-gradient(90deg, #D4AF37, #E9CF7A, #F3E5AB, #E9CF7A, #D4AF37);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   animation: gold-shimmer 2.5s ease-in-out infinite;
-  filter: drop-shadow(0 0 8px rgba(233, 30, 99, 0.25));
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.25));
 }
 
 .shine-sweep {
@@ -82,7 +82,7 @@
   background: linear-gradient(
     90deg,
     rgba(255, 255, 255, 0) 0%,
-    rgba(255, 128, 171, 0.8) 50%,
+    rgba(212, 175, 55, 0.7) 50%,
     rgba(255, 255, 255, 0) 100%
   );
   mix-blend-mode: overlay;
@@ -91,24 +91,41 @@
 }
 
 .gold-gradient-bg {
-  background: linear-gradient(135deg, #FFB300 0%, #FFD54F 50%, #FF8F00 100%);
+  background: linear-gradient(135deg, #D4AF37 0%, #E9CF7A 50%, #B8962C 100%);
 }
 
 .plum-gradient-bg {
-  background: linear-gradient(135deg, #E91E63 0%, #C2185B 100%);
+  background: linear-gradient(135deg, #D89CA4 0%, #C98590 100%);
+}
+
+.rose-card {
+  background: linear-gradient(135deg, #D89CA4 0%, #C98590 100%);
 }
 
 /* Custom luxury scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #241019;
+  background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #7A2B4E;
+  background: rgba(212, 175, 55, 0.2);
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #E91E63;
+  background: rgba(212, 175, 55, 0.4);
+}
+::-webkit-scrollbar-button {
+  background: transparent;
+  height: 0;
+  display: none;
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+html {
+  scrollbar-color: rgba(212, 175, 55, 0.2) transparent;
+  scrollbar-width: thin;
 }

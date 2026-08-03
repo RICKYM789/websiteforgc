@@ -68,6 +68,28 @@ export const SALON_INFO = {
   academyGraduatesCount: "450+",
 };
 
+export interface Branch {
+  id: string;
+  name: string;
+  address: string;
+  googleMapsUrl?: string;
+}
+
+export const BRANCHES: Branch[] = [
+  {
+    id: "palakkad",
+    name: "Girls Corner - Palakkad",
+    address: "16/22 (3), 1st Floor, NS Tower, Opp. Pazhayakotta Masjid, Near Victoria College, Palakkad, Kerala",
+    googleMapsUrl: "https://maps.google.com/?q=NS+Tower+Near+Victoria+College+Palakkad+Kerala",
+  },
+  {
+    id: "coimbatore",
+    name: "Girls Corner - Coimbatore",
+    address: "Address provided via shared link",
+    googleMapsUrl: "https://share.google/UrzVEC5gYmPjBvFM7",
+  },
+];
+
 export const SERVICES: ServiceItem[] = [
   // Bridal Services
   {
@@ -292,8 +314,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "g3",
     title: "Silky Smooth Keratin Transformation",
-    category: "hair",
-    image: "/party.jpeg",
+    category: "transformations",
+    image: "/keratine-transformation.jpeg" ,
     description: "High-shine hair treatment result eliminating deep frizzy texture.",
   },
   {
@@ -348,7 +370,7 @@ export const COURSES: CourseItem[] = [
     duration: "1 Month",
     level: "Advanced Professional",
     certification: "Master Bridal Makeup Specialist",
-    image: "/acadamey.jpeg",
+    image: "/hd-makup.jpeg",
     modules: [
       "Color Theory, Undertone Matching & Concealing",
       "HD Airbrush & Sweat-proof Waterproofing Secrets",
@@ -370,7 +392,7 @@ export const COURSES: CourseItem[] = [
     duration: "2 Weeks",
     level: "All Skill Levels",
     certification: "Nail Art Technician Certificate",
-    image: "/WhatsApp Image 2026-08-01 at 12.21.34 PM (3).jpeg",
+    image: "/nail (2).jpeg",
     modules: [
       "Nail Anatomy, Preparation & Sanitation",
       "Acrylic & Gel Extension Application",
