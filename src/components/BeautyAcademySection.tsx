@@ -46,11 +46,11 @@ function CourseCard({ course }: { course: CourseItem }) {
 
           {/* Modules */}
           <div className="space-y-1.5">
-            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-primary">Syllabus Highlights:</p>
+            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-dark">Syllabus Highlights:</p>
             <ul className="space-y-1">
               {course.modules.slice(0, 4).map((mod, i) => (
                 <li key={i} className="flex items-start gap-2 text-[11px] text-brand-dark">
-                  <BookOpen className="w-3 h-3 text-brand-gold shrink-0 mt-0.5" />
+                  <BookOpen className="w-3 h-3 text-black shrink-0 mt-0.5" />
                   <span>{mod}</span>
                 </li>
               ))}
