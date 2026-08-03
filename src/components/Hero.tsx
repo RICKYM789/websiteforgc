@@ -39,16 +39,12 @@ export default function Hero() {
 
             {/* Main Headline */}
             <h1 className="font-serif text-2xl sm:text-2xl lg:text-2xl font-bold tracking-tight text-brand-dark leading-[1.15]">
-              Bridal Makeovers That Make Your Special Day{" "}
-              <span className="relative inline-block shine-sweep">
-                <span className="gold-gradient-text italic font-serif">Unforgettable</span>
-                <span aria-hidden className="shine-bar" />
-              </span>
+              Best Bridal Makeup Studio in Palakkad for Timeless Wedding Beauty
             </h1>
 
             {/* Subheadline */}
             <p className="text-base sm:text-lg text-brand-muted max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans">
-              Welcome to <strong className="text-brand-dark font-semibold">Girls Corner Beauty Salon & Makeover Studio</strong> in Palakkad. We combine expert artistry, skin-first hygiene, and bespoke styling so you look radiant, natural, and timelessly elegant.
+              Welcome to <strong className="text-brand-dark font-semibold">Girls Corner Beauty Salon & Makeover Studio</strong> in Palakkad. We are a trusted beauty salon and bridal makeup artist near Victoria College, delivering elegant bridal looks, hair styling, and professional beautician training.
             </p>
 
             {/* Highlighted Psychology Bullet Points */}

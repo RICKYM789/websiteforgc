@@ -26,7 +26,7 @@ export default function FAQSection() {
   };
 
   return (
-    <section id="faq" className="py-20 relative overflow-hidden">
+    <section id="faq" className="py-12 relative overflow-hidden">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}

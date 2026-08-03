@@ -50,7 +50,7 @@ export default function BridalExperience() {
   }, []);
 
   return (
-    <section id="bridal" className={`py-20 relative ${styles.bridalSection}`}>
+    <section id="bridal" className={`py-12 relative ${styles.bridalSection}`}>
       <div className={styles.fireflies} aria-hidden>
         {fireflies.map((f, i) => (
           <div
@@ -80,9 +80,9 @@ export default function BridalExperience() {
             href={`https://wa.me/91${SALON_INFO.whatsapp}?text=${encodeURIComponent("Hi Girls Corner! I would like to book a bridal consultation for my upcoming wedding.")}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="gold-gradient-bg text-brand-dark px-8 py-3.5 rounded-full font-bold text-sm shadow-gold hover:opacity-95 transition-all flex items-center gap-2"
+            className="gold-gradient-bg text-black px-8 py-3.5 rounded-full font-bold text-sm shadow-gold hover:opacity-95 transition-all flex items-center gap-2"
           >
-            <MessageCircle className="w-4 h-4" />
+            <MessageCircle className="w-4 h-4 text-black" />
             <span>Book Bridal Dates on WhatsApp</span>
           </a>
         </div>

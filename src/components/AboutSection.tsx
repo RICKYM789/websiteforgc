@@ -24,8 +24,8 @@ export default function AboutSection() {
           >
             <div className="relative mx-auto max-w-[240px] lg:max-w-[400px]">              <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-white aspect-square">
                 <Image
-                  src="/about-main.jpeg"
-                  alt="Girls Corner Studio Story"
+                  src="/beauty-salon-studio-palakkad.jpeg"
+                  alt="Girls Corner Beauty Salon studio interior in Palakkad"
                   fill
                   className="object-cover object-center"
                   sizes="(max-width: 768px) 100vw, 450px"
@@ -53,8 +53,7 @@ className="lg:col-span-7 space-y-1"          >
           
 
             <h2 className="font-serif text-lg sm:text-xl lg:text-2xl font-bold text-brand-dark leading-tight">
-              Where Passion for Beauty Meets{" "}
-              <span className="gold-gradient-text italic">Unrivaled Artistry</span>
+              Professional Beauty Salon near Victoria College, Palakkad
             </h2>
 
             <p className="text-sm text-brand-muted leading-relaxed font-sans">

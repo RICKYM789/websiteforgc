@@ -20,7 +20,7 @@ export default function ServicesSection() {
   const filteredServices = SERVICES.filter((s) => s.category === activeTab);
 
   return (
-    <section id="services" className="py-20 relative overflow-hidden">
+    <section id="services" className="py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Heading */}
@@ -31,7 +31,7 @@ export default function ServicesSection() {
           </div>
 
           <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-dark">
-            Our Signature <span className="gold-gradient-text italic">Services & Courses</span>
+            Our Signature Salon Services & Courses in Palakkad
           </h2>
 
           <p className="text-sm sm:text-base text-brand-muted font-sans leading-relaxed">
@@ -73,7 +73,7 @@ export default function ServicesSection() {
               exit={{ opacity: 0, y: -15 }}
               transition={{ duration: 0.3 }}
             >
-              <HorizontalCarousel>
+              <HorizontalCarousel autoPlay autoPlayInterval={2000}>
                 {filteredServices.map((service) => (
                   <div
                     key={service.id}

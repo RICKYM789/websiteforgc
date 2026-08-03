@@ -25,7 +25,7 @@ export default function GallerySection() {
     : GALLERY_ITEMS.filter((item) => item.category === selectedCategory);
 
   return (
-    <section id="gallery" className="py-20 relative overflow-hidden">
+    <section id="gallery" className="py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Title */}
@@ -36,7 +36,7 @@ export default function GallerySection() {
           </div>
 
           <h2 className="font-serif text-3xl sm:text-5xl font-bold text-brand-dark">
-            Real Transformations & <span className="gold-gradient-text italic">Artistry Portfolio</span>
+            Real Transformations & <span className="gold-gradient-text italic">Palakkad Bridal Portfolio</span>
           </h2>
 
           <p className="text-sm sm:text-base text-brand-muted font-sans leading-relaxed">
@@ -62,8 +62,8 @@ export default function GallerySection() {
         </div>
 
         {/* Carousel Gallery (single-row) */}
-        <div className="mt-12">
-          <HorizontalCarousel>
+        <div className="mt-10">
+          <HorizontalCarousel autoPlay autoPlayInterval={2000}>
             {filteredItems.map((item) => (
               <div key={item.id} className="px-2">
                 <motion.div
@@ -82,10 +82,10 @@ export default function GallerySection() {
                     className="object-cover group-hover:scale-110 transition-transform duration-700"
                     sizes="(max-width: 768px) 100vw, 400px"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-white/90 via-white/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-white/95 via-white/40 to-transparent" />
 
                   {/* Overlay Details */}
-                  <div className="absolute inset-0 p-6 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <div className="absolute inset-0 p-6 flex flex-col justify-between">
                     <div className="flex justify-end">
                       <span className="w-9 h-9 rounded-full bg-white/70 backdrop-blur-md flex items-center justify-center text-brand-dark">
                         <Maximize2 className="w-4 h-4" />

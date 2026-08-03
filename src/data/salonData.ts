@@ -85,8 +85,8 @@ export const BRANCHES: Branch[] = [
   {
     id: "coimbatore",
     name: "Girls Corner - Coimbatore",
-    address: "Address provided via shared link",
-    googleMapsUrl: "https://share.google/UrzVEC5gYmPjBvFM7",
+    address: "Opp. Annapoorna, Aparna Bus Stop, Kuniyamuthur, Coimbatore, Tamil Nadu - 641008",
+    googleMapsUrl: "https://maps.google.com/?q=Opposite+Annapoorna,+Aparna+Bus+Stop,+Kuniyamuthur,+Coimbatore,+Tamil+Nadu+641008",
   },
 ];
 
@@ -338,6 +338,34 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: "salon",
     image: "/transformation.jpeg",
     description: "Soft pink chrome gel extensions adorned with subtle gold foil accents.",
+  },
+  {
+    id: "g7",
+    title: "Bridal Hairstyle & Finishing",
+    category: "hair",
+    image: "/bridal-hairstyle-palakkad.jpeg",
+    description: "Voluminous bridal hair sculpting with soft curls and elegant flower setting.",
+  },
+  {
+    id: "g8",
+    title: "Precision Haircut & Styling",
+    category: "hair",
+    image: "/haircut-styling-palakkad.jpeg",
+    description: "Sharp precision cuts and salon blow-dry styling for a fresh everyday look.",
+  },
+  {
+    id: "g9",
+    title: "Global Hair Coloring & Highlights",
+    category: "hair",
+    image: "/hair-coloring-palakkad.jpeg",
+    description: "Rich global shades and subtle balayage highlights for dimensional shine.",
+  },
+  {
+    id: "g10",
+    title: "Keratin Smoothening Treatment",
+    category: "hair",
+    image: "/keratin-hair-smoothening-palakkad.jpeg",
+    description: "Frizz-free mirror-shine smoothing treatment for long-lasting manageable hair.",
   },
 ];
 

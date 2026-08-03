@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@config "../../tailwind.config.ts";
+
 @layer base {
   html {
     scroll-behavior: smooth;

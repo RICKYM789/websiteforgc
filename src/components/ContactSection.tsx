@@ -26,7 +26,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-20 relative overflow-hidden">
+    <section id="contact" className="py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
@@ -136,20 +136,6 @@ export default function ContactSection() {
                   <span>Open Location in Google Maps</span>
                 </a>
               </div>
-            </div>
-
-            {/* Embedded Google Map Box */}
-            <div className="rounded-3xl overflow-hidden shadow-sm border border-brand-secondary/30 h-64 relative bg-gray-100">
-              <iframe
-                title="Girls Corner Beauty Salon Location Map Palakkad"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.608323896593!2d76.65427181480068!3d10.772336992324354!2m3!1f0!0f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba86ded70bf4255%3A0xb35a706b8bd82531!2sVictoria%20College%20Palakkad!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen={false}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
             </div>
           </div>
 
@@ -277,6 +263,45 @@ export default function ContactSection() {
             </form>
           </div>
 
+        </div>
+
+        {/* Embedded Google Maps */}
+        <div className="mt-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 p-10 gap-6">
+            {/* Palakkad Map Card */}
+            <div className="rounded-2xl overflow-hidden shadow-md">
+              <div className="bg-white/90 backdrop-blur px-3 py-2 text-center">
+                <p className="text-[11px] font-bold text-brand-dark uppercase tracking-wider">Girls Corner Palakkad</p>
+              </div>
+              <iframe
+                title="Girls Corner Beauty Salon Location Map Palakkad"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.608323896593!2d76.65427181480068!3d10.772336992324354!2m3!1f0!0f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba86ded70bf4255%3A0xb35a706b8bd82531!2sVictoria%20College%20Palakkad!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="w-full h-56 sm:h-64"
+              />
+            </div>
+
+            {/* Coimbatore Map Card */}
+            <div className="rounded-2xl overflow-hidden shadow-md">
+              <div className="bg-white/90 backdrop-blur px-3 py-2 text-center">
+                <p className="text-[11px] font-bold text-brand-dark uppercase tracking-wider">Girls Corner Coimbatore</p>
+              </div>
+              <iframe
+                title="Girls Corner Beauty Salon Location Map Coimbatore"
+                src={`https://www.google.com/maps?q=${encodeURIComponent("Opposite Annapoorna, Aparna Bus Stop, Kuniyamuthur, Coimbatore, Tamil Nadu 641008")}&output=embed&z=16`}
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="w-full h-56 sm:h-64"
+              />
+            </div>
+          </div>
         </div>
 
       </div>
