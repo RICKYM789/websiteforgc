@@ -125,10 +125,10 @@ export default function ServicesSection() {
 
                           {/* Benefits list */}
                           <div className="space-y-1.5 pt-1">
-                            <p className="text-[11px] font-bold uppercase text-brand-primary tracking-wider">Key Highlights:</p>
+                            <p className="text-[11px] font-bold uppercase text-brand-dark tracking-wider">Key Highlights:</p>
                             {service.benefits.map((b, i) => (
                               <div key={i} className="flex items-start gap-2 text-xs text-brand-dark">
-                                <Check className="w-3.5 h-3.5 text-brand-gold shrink-0 mt-0.5" />
+                                <Check className="w-3.5 h-3.5 text-black shrink-0 mt-0.5" />
                                 <span>{b}</span>
                               </div>
                             ))}
