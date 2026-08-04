@@ -47,7 +47,7 @@ export default function Navbar() {
     </span>
 
     <span className="text-[10px] sm:text-xs font-sans tracking-widest text-white uppercase font-semibold block">
-      Bridal studio|Beauty Salon|Academy
+      Bridal studio | Beauty Salon | Academy
     </span>
   </div>
 </a>
