@@ -86,11 +86,10 @@ export default function ServicesSection() {
                           src={service.image}
                           alt={service.name}
                           fill
-                          style={{ objectPosition: '50% 35%' }}
+                          style={{ objectPosition: service.id === 'wedding-makeup' ? '50% 40%' : '50% 35%' }}
                           className="object-cover group-hover:scale-105 transition-transform duration-700"
                           sizes="(max-width: 768px) 100vw, 400px"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-white/80 via-transparent to-transparent" />
 
                         {/* Badge Overlay */}
                         {service.popular && (

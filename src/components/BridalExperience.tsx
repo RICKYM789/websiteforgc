@@ -1,11 +1,10 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Sparkles, CalendarCheck, Palette, Sparkle, Crown, Heart, CheckCircle2, MessageCircle } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import { SALON_INFO } from "@/data/salonData";
-import Tilt3D from "@/components/Tilt3D";
 import styles from "./BridalExperience.module.css";
 
 type Firefly = {
@@ -22,6 +21,33 @@ type Firefly = {
   dxEnd: string;
   dyEnd: string;
 };
+
+const bridalImages = [
+  "/BRIDEL1.PNG",
+  "/BRIDEL3.PNG",
+  "/BRIDEL4.PNG",
+  "/BRIDEL5.PNG",
+  "/BRIDEL6.PNG",
+  "/BRIDEL7.PNG",
+  "/BRIDEL8.PNG",
+  "/BRIDEL9.PNG",
+  "/BRIDEL10.PNG",
+  "/BRIDEL11.PNG",
+  "/BRIDEL12.PNG",
+  "/BRIDEL13.PNG",
+  "/BRIDEL15.PNG",
+  "/BRIDEL16.PNG",
+  "/BRIDEL17.PNG",
+  "/BRIDEL18.PNG",
+  "/BRIDEL19.PNG",
+  "/BRIDEL20.PNG",
+  "/BRIDEL21.PNG",
+  "/BRIDEL22.PNG",
+  "/BRIDEL24.PNG",
+  "/BRIDEL27.PNG",
+  "/BRIDEL30.PNG",
+  "/BRIDEL32.PNG",
+];
 
 const createFireflies = (count: number): Firefly[] => {
   const rand = (min: number, max: number) => Math.random() * (max - min) + min;
@@ -43,37 +69,8 @@ const createFireflies = (count: number): Firefly[] => {
 };
 
 export default function BridalExperience() {
-  const [fireflies, setFireflies] = useState<Firefly[]>([]);
-
-  useEffect(() => {
-    setFireflies(createFireflies(14));
-  }, []);
-
   return (
     <section id="bridal" className={`py-8 lg:py-12 relative ${styles.bridalSection}`}>
-      <div className={styles.fireflies} aria-hidden>
-        {fireflies.map((f, i) => (
-          <div
-            key={i}
-            className={styles.firefly}
-            style={{
-              left: f.left,
-              top: f.top,
-              ['--size' as any]: f.size,
-              ['--duration' as any]: f.duration,
-              ['--delay' as any]: f.delay,
-              ['--opacity' as any]: f.opacity,
-              ['--dx' as any]: f.dx,
-              ['--dy' as any]: f.dy,
-              ['--dx-mid' as any]: f.dxMid,
-              ['--dy-mid' as any]: f.dyMid,
-              ['--dx-end' as any]: f.dxEnd,
-              ['--dy-end' as any]: f.dyEnd,
-            }}
-          />
-        ))}
-      </div>
-
       <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ${styles.contentWrapper}`}>
         <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
@@ -85,6 +82,38 @@ export default function BridalExperience() {
             <MessageCircle className="w-4 h-4 text-black" />
             <span>Book Bridal Dates on WhatsApp</span>
           </a>
+        </div>
+
+        <div className="mt-10">
+          <div className="text-center mb-6">
+            <p className="text-xs sm:text-sm uppercase tracking-[0.3em] text-[#f5d98c] font-semibold">
+              Bridal Portfolio
+            </p>
+            <h3 className="mt-2 font-serif text-2xl sm:text-3xl font-semibold text-[#fff4e3]">
+              Signature wedding looks crafted with elegance
+            </h3>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+            {bridalImages.map((src, index) => (
+              <motion.div
+                key={src}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.4, delay: index * 0.08 }}
+                className={styles.imageCard}
+              >
+                <Image
+                  src={src}
+                  alt={`Bridal look ${index + 1}`}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                />
+                
+              </motion.div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

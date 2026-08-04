@@ -29,7 +29,6 @@ function CourseCard({ course }: { course: CourseItem }) {
             className="object-cover group-hover:scale-105 transition-transform duration-700"
             sizes="(max-width: 768px) 100vw, 400px"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-white/80 via-transparent to-transparent" />
           <span className="absolute top-3 left-3 gold-gradient-bg text-brand-dark px-2.5 py-0.5 rounded-full text-[10px] font-bold shadow-md">
             {course.duration}
           </span>
@@ -136,20 +135,20 @@ export default function BeautyAcademySection() {
         </div>
 
         {/* Academy Key Highlights Bar */}
-        <div className="mt-6 lg:mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 p-6 rounded-2xl rose-card border border-brand-secondary/30">
-          <div className="text-center space-y-1">
+        <div className="mt-6 lg:mt-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="text-center space-y-1 p-6 rounded-2xl rose-card border border-brand-secondary/30 shadow-sm hover:shadow-luxury transition-all">
             <p className="font-serif text-2xl font-bold text-[#3E2723]">100%</p>
             <p className="text-xs text-brand-dark font-medium">Practical Live Model Practice</p>
           </div>
-          <div className="text-center space-y-1">
+          <div className="text-center space-y-1 p-6 rounded-2xl rose-card border border-brand-secondary/30 shadow-sm hover:shadow-luxury transition-all">
             <p className="font-serif text-2xl font-bold text-[#3E2723]">450+</p>
             <p className="text-xs text-brand-dark font-medium">Successful Graduates</p>
           </div>
-          <div className="text-center space-y-1">
+          <div className="text-center space-y-1 p-6 rounded-2xl rose-card border border-brand-secondary/30 shadow-sm hover:shadow-luxury transition-all">
             <p className="font-serif text-2xl font-bold text-[#3E2723]">Govt-Recognized</p>
             <p className="text-xs text-brand-dark font-medium">Official Certification</p>
           </div>
-          <div className="text-center space-y-1">
+          <div className="text-center space-y-1 p-6 rounded-2xl rose-card border border-brand-secondary/30 shadow-sm hover:shadow-luxury transition-all">
             <p className="font-serif text-2xl font-bold text-[#3E2723]">Placement</p>
             <p className="text-xs text-brand-dark font-medium">Career & Studio Support</p>
           </div>

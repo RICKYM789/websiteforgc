@@ -40,14 +40,14 @@ export default function Navbar() {
         <div className="flex items-center justify-between">
           {/* Brand */}
           {/* Brand */}
-<a href="#" className="flex items-center gap-2">
-  <div>
-    <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-brand-primary block leading-tight">
-      Girls Corner | Edveena Makeup Artistry
+<a href="#" className="flex items-center">
+  <div className="text-center">
+    <span className="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-brand-primary leading-tight">
+      Girls Corner
     </span>
 
-    <span className="text-[8px] sm:text-xs font-sans tracking-widest text-white uppercase font-semibold block">
-      Bridal studio | Beauty Salon | Academy
+    <span className="block font-sans text-[10px] sm:text-xs font-semibold text-white uppercase tracking-widest mt-1.5">
+      Edveena Makeup Artistry
     </span>
   </div>
 </a>

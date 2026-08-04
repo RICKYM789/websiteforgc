@@ -72,17 +72,16 @@ export default function GallerySection() {
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.35 }}
                   onClick={() => setActiveModalImage(item)}
-                  className="group relative h-80 rounded-3xl overflow-hidden cursor-pointer rose-card shadow-sm hover:shadow-luxury border border-brand-secondary/20"
+                  className="group relative h-[26rem] sm:h-[30rem] rounded-3xl overflow-hidden cursor-pointer rose-card shadow-sm hover:shadow-luxury border border-brand-secondary/20"
                 >
                   <Image
                     src={item.image}
                     alt={item.title}
                     fill
                     style={{ objectPosition: '50% 35%' }}
-                    className="object-cover group-hover:scale-110 transition-transform duration-700"
+                    className="object-cover object-center group-hover:scale-110 transition-transform duration-700"
                     sizes="(max-width: 768px) 100vw, 400px"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-white/95 via-white/40 to-transparent" />
 
                   {/* Overlay Details */}
                   <div className="absolute inset-0 p-6 flex flex-col justify-between">

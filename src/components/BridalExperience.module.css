@@ -1,8 +1,8 @@
 .bridalSection {
   position: relative;
   overflow: hidden;
-  background: radial-gradient(1200px 600px at 10% 10%, rgba(20,12,8,0.55), rgba(10,6,4,0.85)), #080404;
-  color: #f6e9da;
+  background: linear-gradient(135deg, #fff9f2 0%, #f8e9db 100%);
+  color: #3d2314;
 }
 
 .contentWrapper {
@@ -15,6 +15,45 @@
   inset: 0;
   z-index: 5;
   pointer-events: none;
+}
+
+.imageCard {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  border: 1px solid rgba(163, 116, 63, 0.16);
+  box-shadow: 0 18px 40px rgba(129, 77, 31, 0.12);
+  background: #fdf7ef;
+}
+
+.imageCard::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.04) 0%, rgba(0,0,0,0.32) 100%);
+  pointer-events: none;
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem;
+  z-index: 1;
+}
+
+.imageOverlay span {
+  display: inline-flex;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 244, 227, 0.95);
+  color: #3d2314;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .firefly {
