@@ -18,7 +18,7 @@ export default function TestimonialsSection() {
     : TESTIMONIALS.filter((t) => t.serviceCategory === selectedFilter);
 
   return (
-    <section id="testimonials" className="py-12 relative overflow-hidden">
+    <section id="testimonials" className="py-8 lg:py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Title */}
@@ -49,7 +49,7 @@ export default function TestimonialsSection() {
         </div>
 
         {/* Filter Pills */}
-        <div className="mt-8 flex flex-wrap justify-center gap-2">
+        <div className="mt-6 lg:mt-8 flex flex-wrap justify-center gap-2">
           {filterOptions.map((opt) => (
             <button
               key={opt}
@@ -66,7 +66,7 @@ export default function TestimonialsSection() {
         </div>
 
         {/* Reviews Carousel */}
-        <div className="mt-12">
+        <div className="mt-8 lg:mt-12">
           <HorizontalCarousel>
             {filteredTestimonials.map((testimonial, idx) => (
               <div key={testimonial.id} className="px-2">
@@ -77,7 +77,7 @@ export default function TestimonialsSection() {
                   className="[perspective:1000px]"
                 >
                   <Tilt3D intensity={8}>
-                    <div className="rose-card rounded-3xl p-8 border border-brand-secondary/30 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col justify-between relative group h-full">
+                    <div className="rose-card rounded-3xl p-5 sm:p-8 border border-brand-secondary/30 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col justify-between relative group h-full">
                       <div className="space-y-4">
                         {/* Rating & Quote Icon */}
                         <div className="flex items-center justify-between">

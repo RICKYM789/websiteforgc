@@ -20,7 +20,7 @@ export default function ServicesSection() {
   const filteredServices = SERVICES.filter((s) => s.category === activeTab);
 
   return (
-    <section id="services" className="py-12 relative overflow-hidden">
+    <section id="services" className="py-8 lg:py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Heading */}
@@ -40,7 +40,7 @@ export default function ServicesSection() {
         </div>
 
         {/* Category Navigation Tabs */}
-        <div className="mt-10 flex justify-center">
+        <div className="mt-6 lg:mt-10 flex justify-center">
           <div className="inline-flex flex-wrap items-center justify-center bg-white p-1.5 rounded-2xl shadow-sm border border-brand-secondary/30 gap-1 sm:gap-2">
             {tabs.map((tab) => {
               const IconComp = tab.icon;
@@ -64,7 +64,7 @@ export default function ServicesSection() {
         </div>
 
         {/* Service Cards Carousel */}
-        <div className="mt-12">
+        <div className="mt-8 lg:mt-12">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeTab}
@@ -117,7 +117,7 @@ export default function ServicesSection() {
                       </div>
 
                       {/* Card Content Body */}
-                      <div className="p-6 flex-1 flex flex-col justify-between space-y-3">
+                      <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-3">
                         <div className="space-y-3">
                           <p className="text-xs text-brand-muted leading-relaxed font-sans">
                             {service.description}

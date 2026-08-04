@@ -102,11 +102,11 @@ function CourseCard({ course }: { course: CourseItem }) {
 
 export default function BeautyAcademySection() {
   return (
-    <section id="academy" className="py-12 relative overflow-hidden">
+    <section id="academy" className="py-8 lg:py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
           <div className="lg:col-span-8 space-y-4">
             <div className="inline-flex items-center gap-2 bg-brand-accent px-4 py-1.5 rounded-full text-xs font-bold text-brand-primary uppercase tracking-widest">
               <GraduationCap className="w-4 h-4" />
@@ -136,7 +136,7 @@ export default function BeautyAcademySection() {
         </div>
 
         {/* Academy Key Highlights Bar */}
-        <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 p-6 rounded-2xl rose-card border border-brand-secondary/30">
+        <div className="mt-6 lg:mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 p-6 rounded-2xl rose-card border border-brand-secondary/30">
           <div className="text-center space-y-1">
             <p className="font-serif text-2xl font-bold text-[#3E2723]">100%</p>
             <p className="text-xs text-brand-dark font-medium">Practical Live Model Practice</p>
@@ -156,7 +156,7 @@ export default function BeautyAcademySection() {
         </div>
 
         {/* Course Cards Carousel */}
-        <div className="mt-10">
+        <div className="mt-8 lg:mt-10">
           <HorizontalCarousel>
             {COURSES.map((course) => (
               <Tilt3D key={course.id} intensity={10}>

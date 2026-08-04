@@ -29,7 +29,7 @@ export default function TrustBar() {
   ];
 
   return (
-    <section className="border-y border-brand-secondary/20 py-8 relative z-20">
+    <section className="border-y border-brand-secondary/20 py-5 lg:py-8 relative z-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
           {pillars.map((pillar, idx) => {

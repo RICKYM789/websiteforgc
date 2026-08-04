@@ -336,7 +336,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "g6",
     title: "Designer Bridal Gel Nail Extensions",
     category: "salon",
-    image: "/nail-art-transformation-palakkad.jpeg",
+    image: "/nail-art-palakkad.jpeg",
     description: "Soft pink chrome gel extensions adorned with subtle gold foil accents.",
   },
   {

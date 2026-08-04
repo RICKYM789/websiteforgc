@@ -26,7 +26,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-12 relative overflow-hidden">
+    <section id="contact" className="py-8 lg:py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
@@ -45,11 +45,11 @@ export default function ContactSection() {
           </p>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div className="mt-8 lg:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           
           {/* Left Contact Card & Info */}
           <div className="lg:col-span-5 space-y-8">
-            <div className="rose-card rounded-3xl p-8 border border-brand-secondary/30 shadow-sm space-y-6">
+            <div className="rose-card rounded-3xl p-5 sm:p-8 border border-brand-secondary/30 shadow-sm space-y-6">
               <h3 className="font-serif text-2xl font-bold text-brand-dark">
                 Studio Contact Details
               </h3>
@@ -140,7 +140,7 @@ export default function ContactSection() {
           </div>
 
           {/* Right Booking Form */}
-          <div className="lg:col-span-7 rose-card rounded-3xl p-8 border border-brand-secondary/30 shadow-luxury">
+          <div className="lg:col-span-7 rose-card rounded-3xl p-5 sm:p-8 border border-brand-secondary/30 shadow-luxury">
             <div className="space-y-2 mb-6">
               <h3 className="font-serif text-2xl font-bold text-brand-dark">
                 Reserve Your Date & Service
@@ -266,8 +266,8 @@ export default function ContactSection() {
         </div>
 
         {/* Embedded Google Maps */}
-        <div className="mt-10">
-          <div className="grid grid-cols-1 sm:grid-cols-2 p-10 gap-6">
+        <div className="mt-8 lg:mt-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 p-4 sm:p-10 gap-4 sm:gap-6">
             {/* Palakkad Map Card */}
             <div className="rounded-2xl overflow-hidden shadow-md">
               <div className="bg-white/90 backdrop-blur px-3 py-2 text-center">

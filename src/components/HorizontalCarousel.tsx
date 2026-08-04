@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState, useRef } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 type Props = {
@@ -24,6 +24,9 @@ export default function HorizontalCarousel({
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
 
+  const touchStartX = useRef<number | null>(null);
+  const touchStartY = useRef<number | null>(null);
+
   useEffect(() => {
     const update = () => {
       const w = window.innerWidth;
@@ -44,26 +47,13 @@ export default function HorizontalCarousel({
   const maxIndex = Math.max(0, items.length - visible);
   const pxGap = typeof gap === "number" ? gap : parseFloat(String(gap)) || 16;
 
-  const [fadeOut, setFadeOut] = useState(false);
-  const firstRun = useRef(true);
-
-  useEffect(() => {
-    if (firstRun.current) {
-      firstRun.current = false;
-      return;
-    }
-    setFadeOut(true);
-    const t = setTimeout(() => setFadeOut(false), 350);
-    return () => clearTimeout(t);
-  }, [index]);
-
   useEffect(() => {
     if (!autoPlay || paused || items.length <= 1) return;
     const id = setInterval(() => {
-      setIndex((i) => (i + 1) % Math.max(1, items.length));
+      setIndex((i) => (i >= maxIndex ? 0 : i + 1));
     }, autoPlayInterval);
     return () => clearInterval(id);
-  }, [autoPlay, paused, items.length, autoPlayInterval]);
+  }, [autoPlay, paused, items.length, autoPlayInterval, maxIndex]);
 
   const stopAuto = () => {
     if (autoPlay) setPaused(true);
@@ -78,23 +68,38 @@ export default function HorizontalCarousel({
     setIndex((i) => Math.min(maxIndex, i + 1));
   };
 
+  const handleTouchStart = (e: React.TouchEvent) => {
+    stopAuto();
+    touchStartX.current = e.touches[0].clientX;
+    touchStartY.current = e.touches[0].clientY;
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current === null || touchStartY.current === null) return;
+    const deltaX = e.changedTouches[0].clientX - touchStartX.current;
+    const deltaY = e.changedTouches[0].clientY - touchStartY.current;
+    touchStartX.current = null;
+    touchStartY.current = null;
+
+    if (Math.abs(deltaX) < 40 || Math.abs(deltaY) > Math.abs(deltaX)) return;
+    if (deltaX < 0) handleNext();
+    else handlePrev();
+  };
+
+  const offset = (index * 100) / Math.max(1, visible);
+
   return (
-    <div className={`relative ${className}`} onClick={stopAuto}>
+    <div
+      className={`relative ${className}`}
+      onClick={stopAuto}
+      onTouchStart={handleTouchStart}
+      onTouchEnd={handleTouchEnd}
+    >
       <div className="overflow-hidden">
         <motion.div
           className="flex items-stretch"
-          animate={{
-            x: `${-(index * 100) / Math.max(1, items.length)}%`,
-            opacity: fadeOut ? 0.25 : 1,
-            scale: fadeOut ? 0.97 : 1,
-          }}
-          transition={{
-            type: "spring",
-            stiffness: 160,
-            damping: 22,
-            opacity: { duration: 0.35, ease: "easeInOut" },
-            scale: { duration: 0.35, ease: "easeInOut" },
-          }}
+          animate={{ x: `-${offset}%` }}
+          transition={{ type: "spring", stiffness: 160, damping: 22 }}
         >
           {items.map((child, idx) => (
             <div

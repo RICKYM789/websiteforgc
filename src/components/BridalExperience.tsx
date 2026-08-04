@@ -50,7 +50,7 @@ export default function BridalExperience() {
   }, []);
 
   return (
-    <section id="bridal" className={`py-12 relative ${styles.bridalSection}`}>
+    <section id="bridal" className={`py-8 lg:py-12 relative ${styles.bridalSection}`}>
       <div className={styles.fireflies} aria-hidden>
         {fireflies.map((f, i) => (
           <div

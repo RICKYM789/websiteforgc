@@ -46,7 +46,7 @@ export default function Navbar() {
       Girls Corner | Edveena Makeup Artistry
     </span>
 
-    <span className="text-[10px] sm:text-xs font-sans tracking-widest text-white uppercase font-semibold block">
+    <span className="text-[8px] sm:text-xs font-sans tracking-widest text-white uppercase font-semibold block">
       Bridal studio | Beauty Salon | Academy
     </span>
   </div>

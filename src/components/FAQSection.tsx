@@ -26,7 +26,7 @@ export default function FAQSection() {
   };
 
   return (
-    <section id="faq" className="py-12 relative overflow-hidden">
+    <section id="faq" className="py-8 lg:py-12 relative overflow-hidden">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -46,7 +46,7 @@ export default function FAQSection() {
         </div>
 
         {/* Category Tabs */}
-        <div className="mt-8 flex flex-wrap justify-center gap-2">
+        <div className="mt-6 lg:mt-8 flex flex-wrap justify-center gap-2">
           {categories.map((cat) => (
             <button
               key={cat.id}
@@ -66,7 +66,7 @@ export default function FAQSection() {
         </div>
 
         {/* FAQ Accordion List */}
-        <div className="mt-10 space-y-4">
+        <div className="mt-6 lg:mt-10 space-y-3 lg:space-y-4">
           {filteredFaqs.map((faq) => {
             const isOpen = openId === faq.id;
             return (
@@ -76,7 +76,7 @@ export default function FAQSection() {
               >
                 <button
                   onClick={() => toggleFaq(faq.id)}
-                  className="w-full text-left p-6 flex items-center justify-between gap-4 focus:outline-none"
+                  className="w-full text-left p-4 sm:p-6 flex items-center justify-between gap-4 focus:outline-none"
                 >
                   <span className="font-serif text-base sm:text-lg font-bold text-brand-dark hover:text-brand-primary transition-colors">
                     {faq.question}
@@ -107,7 +107,7 @@ export default function FAQSection() {
         </div>
 
         {/* Still Have Questions CTA */}
-        <div className="mt-12 text-center p-8 rose-card rounded-3xl border border-brand-secondary/30 space-y-3 shadow-sm">
+        <div className="mt-8 lg:mt-12 text-center p-6 sm:p-8 rose-card rounded-3xl border border-brand-secondary/30 space-y-3 shadow-sm">
           <h3 className="font-serif text-xl font-bold text-brand-dark">
             Have a Specific Question for Your Wedding or Hair Treatment?
           </h3>

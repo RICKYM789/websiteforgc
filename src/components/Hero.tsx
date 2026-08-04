@@ -9,18 +9,18 @@ import { GoldenStar } from "@/components/GoldenStar";
 
 export default function Hero() {
   return (
-<section className="relative overflow-hidden pt-4 pb-10 lg:pt-8 lg:pb-12">      {/* Decorative Blur Orbs */}
+<section className="relative overflow-hidden pt-2 pb-8 lg:pt-8 lg:pb-12">      {/* Decorative Blur Orbs */}
       <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-primary/25 blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-brand-gold/15 blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-6 items-center">          
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-center">          
           {/* Left Hero Content */}
           <motion.div
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="lg:col-span-7 space-y-6 text-center lg:text-left"
+            className="lg:col-span-7 space-y-5 lg:space-y-6 text-center lg:text-left"
           >
             {/* Top Rating & Specialization Badges */}
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">

@@ -25,7 +25,7 @@ export default function GallerySection() {
     : GALLERY_ITEMS.filter((item) => item.category === selectedCategory);
 
   return (
-    <section id="gallery" className="py-12 relative overflow-hidden">
+    <section id="gallery" className="py-8 lg:py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Title */}
@@ -45,7 +45,7 @@ export default function GallerySection() {
         </div>
 
         {/* Filter Tabs */}
-        <div className="mt-10 flex flex-wrap justify-center gap-2">
+        <div className="mt-6 lg:mt-10 flex flex-wrap justify-center gap-2">
           {categories.map((cat) => (
             <button
               key={cat.id}
@@ -62,7 +62,7 @@ export default function GallerySection() {
         </div>
 
         {/* Carousel Gallery (single-row) */}
-        <div className="mt-10">
+        <div className="mt-8 lg:mt-10">
           <HorizontalCarousel autoPlay autoPlayInterval={4000}>
             {filteredItems.map((item) => (
               <div key={item.id} className="px-2">
