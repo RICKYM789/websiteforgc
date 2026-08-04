@@ -315,7 +315,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "g3",
     title: "Silky Smooth Keratin Transformation",
     category: "transformations",
-    image: "/party-makeup-palakkad.jpeg",
+    image: "/keratin-hair-smoothening-palakkad.jpeg",
     description: "High-shine hair treatment result eliminating deep frizzy texture.",
   },
   {
