@@ -41,7 +41,6 @@ const bridalImages = [
   "/BRIDEL18.PNG",
   "/BRIDEL19.PNG",
   "/BRIDEL20.PNG",
-  "/BRIDEL21.PNG",
   "/BRIDEL22.PNG",
   "/BRIDEL24.PNG",
   "/BRIDEL27.PNG",

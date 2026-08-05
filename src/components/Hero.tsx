@@ -78,7 +78,7 @@ export default function Hero() {
             <div className="relative mx-auto max-w-md lg:max-w-none">
               {/* Main Image Frame with Gold Border accent */}
 <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[5/4]">                <Image
-                  src="/bridal-makeup-salon-palakkad-hero.jpeg"
+                  src="/Bridel4.png"
                   alt="Bridal Makeover Studio Palakkad - Girls Corner"
                   fill
                   priority
@@ -100,7 +100,7 @@ export default function Hero() {
                   </div>
                   <div>
                     <p className="text-xs font-bold text-brand-dark">1,200+ Brides</p>
-                    <p className="text-[11px] text-brand-muted">Styled for their special day in Kerala</p>
+                    <p className="text-[11px] text-brand-muted">Styled for their special day around Kerala & Tamilnadu</p>
                   </div>
                 </div>
               </motion.div>
@@ -117,7 +117,7 @@ export default function Hero() {
                   </div>
                   <div>
                     <p className="text-xs font-bold text-brand-dark">Beauty Academy</p>
-                    <p className="text-[11px] text-brand-muted">450+ Certified Alumni</p>
+                    <p className="text-[11px] text-brand-muted">250+ Certified Alumni</p>
                   </div>
                 </div>
               </motion.div>

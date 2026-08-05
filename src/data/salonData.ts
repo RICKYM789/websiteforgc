@@ -65,7 +65,7 @@ export const SALON_INFO = {
   experienceYears: "12+",
   happyClientsCount: "5,000+",
   bridalTransformationsCount: "1,200+",
-  academyGraduatesCount: "450+",
+  academyGraduatesCount: "250+",
 };
 
 export interface Branch {
@@ -85,7 +85,7 @@ export const BRANCHES: Branch[] = [
   {
     id: "coimbatore",
     name: "Girls Corner - Coimbatore",
-    address: "Opp. Annapoorna, Aparna Bus Stop, Kuniyamuthur, Coimbatore, Tamil Nadu - 641008",
+    address: "Opposite to. Annapoorna, Aparna Bus Stop, Kuniyamuthur, Coimbatore, Tamil Nadu - 641008",
     googleMapsUrl: "https://maps.google.com/?q=Opposite+Annapoorna,+Aparna+Bus+Stop,+Kuniyamuthur,+Coimbatore,+Tamil+Nadu+641008",
   },
 ];
@@ -403,13 +403,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     description: "A timeless bridal finish with premium styling and detail.",
   },
   {
-    id: "g26",
-    title: "Bridal Look 21",
-    category: "bridal",
-    image: "/BRIDEL21.PNG",
-    description: "Elegant bridal artistry designed to complement every feature.",
-  },
-  {
     id: "g27",
     title: "Bridal Look 22",
     category: "bridal",
@@ -597,13 +590,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: "bridal",
     image: "/BRIDEL20.PNG",
     description: "A timeless bridal finish with premium styling and detail.",
-  },
-  {
-    id: "g26",
-    title: "Bridal Look 21",
-    category: "bridal",
-    image: "/BRIDEL21.PNG",
-    description: "Elegant bridal artistry designed to complement every feature.",
   },
   {
     id: "g27",
