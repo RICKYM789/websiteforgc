@@ -116,8 +116,8 @@ export default function Hero() {
                     <GraduationCap className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="text-xs font-bold text-brand-dark">Bridal Transformations</p>
-                    <p className="text-[11px] text-brand-muted">1,200 + Happy Bridals</p>
+                    <p className="text-xs font-bold text-brand-dark">Beauty Academy</p>
+                    <p className="text-[11px] text-brand-muted">250+ Certified Alumni</p>
                   </div>
                 </div>
               </motion.div>
