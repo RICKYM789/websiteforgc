@@ -17,7 +17,7 @@ const jsonLd = {
     postalCode: "678001",
     addressCountry: "IN",
   },
-  url: "https://girlscornerpalakkad.com",
+  url: "https://www.edveenamakupartistry.co.in",
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -40,7 +40,7 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://girlscornerpalakkad.com"),
+  metadataBase: new URL("https://www.edveenamakeupartistry.co.in"),
   title: "Girls Corner Beauty Salon & Bridal Makeup Studio | Palakkad",
   description:
     "Girls Corner Beauty Salon & Makeover Studio in Palakkad. Bridal makeup, hair styling, beauty treatments, saree draping, nail art, and beautician academy courses.",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     "Hair Styling Palakkad",
   ],
   alternates: {
-    canonical: "https://girlscornerpalakkad.com",
+    canonical: "https://www.edveenamakeupartistry.co.in",
   },
   openGraph: {
     title: "Girls Corner Beauty Salon & Bridal Makeup Studio | Palakkad",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "https://girlscornerpalakkad.com/bridal-makeup-salon-palakkad-hero.jpeg",
+        url: "https://www.edveenamakeupartistry.co.in/bridal-makeup-salon-palakkad-hero.jpeg",
         width: 1200,
         height: 630,
         alt: "Girls Corner Beauty Salon Bridal Makeup Studio Palakkad",

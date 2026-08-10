@@ -88,7 +88,7 @@ export default function BridalExperience() {
             <p className="text-xs sm:text-sm uppercase tracking-[0.3em] text-[#f5d98c] font-semibold">
               Bridal Portfolio
             </p>
-            <h3 className="mt-2 font-serif text-2xl sm:text-3xl font-semibold text-[#fff4e3]">
+            <h3 className="mt-2 font-serif text-2xl sm:text-3xl font-semibold text- dark">
               Signature wedding looks crafted with elegance
             </h3>
           </div>
